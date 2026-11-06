@@ -1,8 +1,6 @@
-<p align="center"><img src="docs/img/field-records-waterfall.png" width="760" alt="Seismic field records acquired with the platform: hammer shot recorded at offsets from 10 m to 50 m"></p>
+<p align="center"><img src="docs/img/banner.svg" width="100%" alt="Wireless MASW Geophone Platform"></p>
 
-<h1 align="center">Wireless Multichannel Geophone Platform for MASW</h1>
-
-<p align="center"><b>Low-cost, distributed IoT seismic acquisition for geotechnical soil characterization, with a digitally assisted analog front-end on PSoC 5LP.</b><br><br>
+<p align="center"><br>
 <img src="https://img.shields.io/badge/PSoC-5LP-1f6feb"> <img src="https://img.shields.io/badge/ESP32--S3-ESP--NOW-e7352c"> <img src="https://img.shields.io/badge/Python-PyQt6%20%7C%20FastAPI-3776ab"> <img src="https://img.shields.io/badge/MATLAB-Simulink-orange"> <img src="https://img.shields.io/badge/PCB-KiCad%20%7C%20JitX-314cb6"> <img src="https://img.shields.io/badge/IEEE-URUCON%202026-00629b"></p>
 
 <p align="center"><a href="#english">English</a> · <a href="#español">Español</a></p>
@@ -17,6 +15,9 @@ Multichannel Analysis of Surface Waves (MASW) infers shear-wave velocity profile
 The core of each node is a **Digitally Assisted Analog Front-End (DA-AFE)** on a PSoC 5LP. The PSoC reuses its own analog multiplexer, delta-sigma ADC, digital filter block and voltage DACs as a feedback system that recenters every analog stage before acquisition. After that, it leaves the signal path untouched.
 
 This work is my Electronics Engineering thesis at Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Advisor: Enrique A. Vargas Cabral, PhD.
+
+
+<p align="center"><img src="docs/img/field-records-waterfall.png" width="760" alt="Seismic field records acquired with the platform: hammer shot recorded at offsets from 10 m to 50 m"><br><sub>Seismic field records acquired with the platform: hammer shot recorded at offsets from 10 m to 50 m</sub></p>
 
 ### Highlights
 - **Peer-reviewed paper accepted at IEEE URUCON 2026** (Montevideo, Nov 2026): *Digitally Assisted Analog Front-End for Geophone Instrumentation.*
