@@ -1,0 +1,29 @@
+# pyproject.toml
+
+[build-system]
+requires = [
+  "hatchling>=1.27.0,<2.0",
+  "hatch-vcs>=0.4.0,<0.5.0"
+]
+build-backend = "hatchling.build"
+
+[project]
+name = "tesis_carrier"
+version = "0.1.0"
+description = "JITX 4.2 port of the PSoC 5LP analog carrier used by Tesis"
+dependencies = [
+  "jitx==4.2.2",
+  "jitxlib-standard==4.2.0"
+]
+requires-python = ">=3.12"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tesis_carrier"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.pyright]
+typeCheckingMode = "standard"
+reportMissingImports = "warning"

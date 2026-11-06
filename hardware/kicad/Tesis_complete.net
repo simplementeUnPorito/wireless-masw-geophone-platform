@@ -1,0 +1,4693 @@
+(export
+	(version "E")
+	(design
+		(source "<PROJECT_DIR>/Tesis_complete.kicad_sch")
+		(date "2026-07-31T06:54:51")
+		(tool "Eeschema 10.0.5")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Tesis_complete.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "A1")
+			(value "CY8CKIT-059_PSoC_5LP")
+			(footprint "Tesis_DevKits:CY8CKIT-059_Target_J1_J2")
+			(datasheet "https://www.infineon.com/assets/row/public/documents/30/44/infineon-cy8ckit-059-psoc-5lp-prototyping-kit-guide-usermanual-en.pdf?fileId=8ac78c8c7d0d8da4017d0ef981770f63")
+			(description "Infineon CY8CKIT-059 PSoC 5LP prototyping kit target board, CY8C5888LTI-LP097 as selected by this project, with J1/J2 carrier headers.")
+			(fields
+				(field
+					(name "Footprint") "Tesis_DevKits:CY8CKIT-059_Target_J1_J2")
+				(field
+					(name "Datasheet") "https://www.infineon.com/assets/row/public/documents/30/44/infineon-cy8ckit-059-psoc-5lp-prototyping-kit-guide-usermanual-en.pdf?fileId=8ac78c8c7d0d8da4017d0ef981770f63")
+				(field
+					(name "Description") "Infineon CY8CKIT-059 PSoC 5LP prototyping kit target board, CY8C5888LTI-LP097 as selected by this project, with J1/J2 carrier headers.")
+			)
+			(libsource
+				(lib "Tesis_DevKits")
+				(part "CY8CKIT-059_PSoC_5LP")
+				(description "Infineon CY8CKIT-059 PSoC 5LP prototyping kit target board, CY8C5888LTI-LP097 as selected by this project, with J1/J2 carrier headers.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "PSoC 5LP CY8CKIT-059 CY8C5888LTI-LP097 development kit module")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Tesis*CY8CKIT*059*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "83d6c0bd-228e-4ab2-8b53-97ef5330da96")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "J1.1")
+						)
+						(pin
+							(num "J1.2")
+						)
+						(pin
+							(num "J1.3")
+						)
+						(pin
+							(num "J1.4")
+						)
+						(pin
+							(num "J1.5")
+						)
+						(pin
+							(num "J1.6")
+						)
+						(pin
+							(num "J1.7")
+						)
+						(pin
+							(num "J1.8")
+						)
+						(pin
+							(num "J1.9")
+						)
+						(pin
+							(num "J1.10")
+						)
+						(pin
+							(num "J1.11")
+						)
+						(pin
+							(num "J1.12")
+						)
+						(pin
+							(num "J1.13")
+						)
+						(pin
+							(num "J1.14")
+						)
+						(pin
+							(num "J1.15")
+						)
+						(pin
+							(num "J1.16")
+						)
+						(pin
+							(num "J1.17")
+						)
+						(pin
+							(num "J1.18")
+						)
+						(pin
+							(num "J1.19")
+						)
+						(pin
+							(num "J1.20")
+						)
+						(pin
+							(num "J1.21")
+						)
+						(pin
+							(num "J1.22")
+						)
+						(pin
+							(num "J1.23")
+						)
+						(pin
+							(num "J1.24")
+						)
+						(pin
+							(num "J1.25")
+						)
+						(pin
+							(num "J1.26")
+						)
+						(pin
+							(num "J2.1")
+						)
+						(pin
+							(num "J2.2")
+						)
+						(pin
+							(num "J2.3")
+						)
+						(pin
+							(num "J2.4")
+						)
+						(pin
+							(num "J2.5")
+						)
+						(pin
+							(num "J2.6")
+						)
+						(pin
+							(num "J2.7")
+						)
+						(pin
+							(num "J2.8")
+						)
+						(pin
+							(num "J2.9")
+						)
+						(pin
+							(num "J2.10")
+						)
+						(pin
+							(num "J2.11")
+						)
+						(pin
+							(num "J2.12")
+						)
+						(pin
+							(num "J2.13")
+						)
+						(pin
+							(num "J2.14")
+						)
+						(pin
+							(num "J2.15")
+						)
+						(pin
+							(num "J2.16")
+						)
+						(pin
+							(num "J2.17")
+						)
+						(pin
+							(num "J2.18")
+						)
+						(pin
+							(num "J2.19")
+						)
+						(pin
+							(num "J2.20")
+						)
+						(pin
+							(num "J2.21")
+						)
+						(pin
+							(num "J2.22")
+						)
+						(pin
+							(num "J2.23")
+						)
+						(pin
+							(num "J2.24")
+						)
+						(pin
+							(num "J2.25")
+						)
+						(pin
+							(num "J2.26")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "A2")
+			(value "ESP32-DevKitC_V4_WROOM_38Pin")
+			(footprint "Tesis_DevKits:ESP32-DevKitC_V4_38Pin")
+			(datasheet "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html")
+			(description "Espressif ESP32-DevKitC V4, 38-pin WROOM/SOLO variant. GPIO6-GPIO11 are marked as internal-flash pins; GPIO16/GPIO17 are not available on WROVER variants.")
+			(fields
+				(field
+					(name "Footprint") "Tesis_DevKits:ESP32-DevKitC_V4_38Pin")
+				(field
+					(name "Datasheet") "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html")
+				(field
+					(name "Description") "Espressif ESP32-DevKitC V4, 38-pin WROOM/SOLO variant. GPIO6-GPIO11 are marked as internal-flash pins; GPIO16/GPIO17 are not available on WROVER variants.")
+			)
+			(libsource
+				(lib "Tesis_DevKits")
+				(part "ESP32-DevKitC_V4_WROOM_38Pin")
+				(description "Espressif ESP32-DevKitC V4, 38-pin WROOM/SOLO variant. GPIO6-GPIO11 are marked as internal-flash pins; GPIO16/GPIO17 are not available on WROVER variants.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "ESP32 DevKitC V4 WROOM 38 pin development kit module")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Tesis*ESP32*DevKitC*V4*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2adedc09-7c40-4770-a339-dc2cfca57298")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "J2.1")
+						)
+						(pin
+							(num "J2.2")
+						)
+						(pin
+							(num "J2.3")
+						)
+						(pin
+							(num "J2.4")
+						)
+						(pin
+							(num "J2.5")
+						)
+						(pin
+							(num "J2.6")
+						)
+						(pin
+							(num "J2.7")
+						)
+						(pin
+							(num "J2.8")
+						)
+						(pin
+							(num "J2.9")
+						)
+						(pin
+							(num "J2.10")
+						)
+						(pin
+							(num "J2.11")
+						)
+						(pin
+							(num "J2.12")
+						)
+						(pin
+							(num "J2.13")
+						)
+						(pin
+							(num "J2.14")
+						)
+						(pin
+							(num "J2.15")
+						)
+						(pin
+							(num "J2.16")
+						)
+						(pin
+							(num "J2.17")
+						)
+						(pin
+							(num "J2.18")
+						)
+						(pin
+							(num "J2.19")
+						)
+						(pin
+							(num "J3.1")
+						)
+						(pin
+							(num "J3.2")
+						)
+						(pin
+							(num "J3.3")
+						)
+						(pin
+							(num "J3.4")
+						)
+						(pin
+							(num "J3.5")
+						)
+						(pin
+							(num "J3.6")
+						)
+						(pin
+							(num "J3.7")
+						)
+						(pin
+							(num "J3.8")
+						)
+						(pin
+							(num "J3.9")
+						)
+						(pin
+							(num "J3.10")
+						)
+						(pin
+							(num "J3.11")
+						)
+						(pin
+							(num "J3.12")
+						)
+						(pin
+							(num "J3.13")
+						)
+						(pin
+							(num "J3.14")
+						)
+						(pin
+							(num "J3.15")
+						)
+						(pin
+							(num "J3.16")
+						)
+						(pin
+							(num "J3.17")
+						)
+						(pin
+							(num "J3.18")
+						)
+						(pin
+							(num "J3.19")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "680uF")
+			(footprint "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm")
+			(description "TopDesign band-pass input capacitor; polarity must be checked at bring-up.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign band-pass input capacitor; polarity must be checked at bring-up.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d497ad5d-4021-327c-cab0-fefa3f52f421")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "27pF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign band-pass feedback capacitor.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign band-pass feedback capacitor.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8ca76f16-46fd-873c-b0c8-b9de4cb297e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "15nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign summing amplifier feedback capacitor.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign summing amplifier feedback capacitor.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3d618b50-700c-b8b9-f0d0-d48232e42c42")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "47nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign PGA_OUT shunt capacitor to VREF.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign PGA_OUT shunt capacitor to VREF.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "969b1257-d0c5-7bf8-b615-cc924080a6b1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "3.3nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign low-pass feedback capacitor.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign low-pass feedback capacitor.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e0cdc66e-06cd-13a4-0053-33f8dda88ef5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "1uF")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(description "TopDesign main VREF decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign main VREF decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "281edf82-cdb8-74c8-268c-a122b7e4c4cd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign main VREF high-frequency decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign main VREF high-frequency decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ba7578ff-2524-6487-e2be-1e373ce4d846")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "1uF")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(description "TopDesign PGA reference decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign PGA reference decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "12c1d349-64e8-6b3d-1fbc-75cd176c89e2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign PGA reference high-frequency decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign PGA reference high-frequency decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e3ceae05-4edc-ef25-8826-aefc866e0c19")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "1uF")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(description "TopDesign BP reference decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign BP reference decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "89479018-a106-5b97-c25c-deeeae4fc01b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign BP reference high-frequency decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign BP reference high-frequency decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c2e29031-55d5-1ed3-3d61-1709cfa81ba9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "1uF")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(description "TopDesign SUM reference decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign SUM reference decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad758826-f7cd-d273-1efb-60069cde1939")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign SUM reference high-frequency decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign SUM reference high-frequency decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "541391ac-805a-74ab-68ea-4978f2eb9f5c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "1uF")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+			(description "TopDesign LP reference decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign LP reference decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a07ded62-c119-f87f-14b5-1c0bf78d2573")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "TopDesign LP reference high-frequency decoupling.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign LP reference high-frequency decoupling.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "101ee5d2-6b46-126a-a96a-73d958a6d7b6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(description "External capacitor used by AMux_ADC.")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "External capacitor used by AMux_ADC.")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "840ab8b6-b004-7d0c-50a7-a3d62b8f401c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "LED_GREEN")
+			(footprint "LED_THT:LED_D3.0mm")
+			(description "Active-high status LED driven by the PSoC LED pin.")
+			(fields
+				(field
+					(name "Footprint") "LED_THT:LED_D3.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Active-high status LED driven by the PSoC LED pin.")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7bf2c2ca-5139-28ce-1142-4ced881eeaa6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "SYNC_EXT")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(description "Optional external synchronization input to ESP32 GPIO32.")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Optional external synchronization input to ESP32 GPIO32.")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "363480db-4b69-8232-90be-0cec287ee455")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "GEOPHONE")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal")
+			(description "Geophone input terminal.")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Geophone input terminal.")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "35602e3f-0b31-f959-1502-f884f8080138")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "MICROSD_5V")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+			(description "Header for a 5 V-compatible microSD SPI module; do not fit a raw 3.3 V card socket here.")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Header for a 5 V-compatible microSD SPI module; do not fit a raw 3.3 V card socket here.")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x06")
+				(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2134edca-ad20-82f9-627f-78f14cd77c4e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "4.7k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "32a3ec8b-b2da-4783-917d-fa0234944570")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "50k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign input bias, GEO_IN_P to VREF.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign input bias, GEO_IN_P to VREF.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b15d5792-04e8-4f4b-1f80-7ede16dc34da")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "50k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign input bias, VREF to GEO_IN_N.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign input bias, VREF to GEO_IN_N.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8a3ccf4d-fa69-f71e-2cd8-392f88d048a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "43k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign band-pass input resistance.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign band-pass input resistance.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "41f62451-6f1c-7618-9834-972e5b56b2a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign band-pass feedback resistance.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign band-pass feedback resistance.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8bef740b-1381-0d3b-697e-71172142da7a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "6.8k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign SE_OUT contribution to the analog summing node.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign SE_OUT contribution to the analog summing node.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5e80a3ce-9a36-95b8-35cf-bde5e34fc532")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign BP_OUT contribution before gain trim.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign BP_OUT contribution before gain trim.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b966c77a-06af-b005-7303-de7aecadfcdd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "27k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign summing amplifier feedback resistance.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign summing amplifier feedback resistance.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0a3b5f78-811d-d21e-931d-212b522af61d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "12k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign low-pass input resistance.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign low-pass input resistance.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "58ce8eda-e862-1826-6557-258ae33a98d1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "150k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign low-pass feedback resistance.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign low-pass feedback resistance.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "faa8c9d0-8102-7df9-a7bd-37ef64313980")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "30k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign PGA reference feed from VREF.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign PGA reference feed from VREF.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e6e75e22-7d8a-c8f1-98d7-977e166d44a0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "30k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign BP reference feed from VREF.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign BP reference feed from VREF.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c60c2cee-e5ca-7f55-bb44-fe7754342f26")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "30k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign SUM reference feed from VREF.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign SUM reference feed from VREF.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2cab158e-6733-36d7-8988-ecf10b7c2ad4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "30k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign LP reference feed from VREF.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign LP reference feed from VREF.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "19cafc7a-8bbc-2658-ac02-9537072f6ea0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "30k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "TopDesign button pull-down.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign button pull-down.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "12aa3a4f-80bd-526f-8e82-ed6e80e06129")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "390")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Current limiter for the active-high PSoC status LED.")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Current limiter for the active-high PSoC status LED.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c628af44-7968-c268-4e31-679a167c1016")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "RV1")
+			(value "2k (31.7% nominal)")
+			(footprint "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical")
+			(description "TopDesign R_12 band-pass contribution trim; wiper tied to the SUM_M end.")
+			(fields
+				(field
+					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TopDesign R_12 band-pass contribution trim; wiper tied to the SUM_M end.")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Potentiometer")
+				(description "Potentiometer")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resistor variable")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Potentiometer*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "790044e7-87bc-9250-11be-2f7cf90026a9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "USER_BUTTON")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(description "User button from the PSoC analog supply to BUTTON_IN.")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "User button from the PSoC analog supply to BUTTON_IN.")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Tesis_complete.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ed868a06-c530-da1e-4b14-af0fdb94a366")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x06")
+			(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x06")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R_Potentiometer")
+			(description "Potentiometer")
+			(footprints
+				(fp "Potentiometer*")
+			)
+			(fields
+				(field
+					(name "Reference") "RV")
+				(field
+					(name "Value") "R_Potentiometer")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Potentiometer")
+				(field
+					(name "Sim.Device") "R")
+				(field
+					(name "Sim.Type") "POT")
+				(field
+					(name "Sim.Pins") "1=r0 2=wiper 3=r1")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Tesis_DevKits")
+			(part "CY8CKIT-059_PSoC_5LP")
+			(description "Infineon CY8CKIT-059 PSoC 5LP prototyping kit target board, CY8C5888LTI-LP097 as selected by this project, with J1/J2 carrier headers.")
+			(docs "https://www.infineon.com/assets/row/public/documents/30/44/infineon-cy8ckit-059-psoc-5lp-prototyping-kit-guide-usermanual-en.pdf?fileId=8ac78c8c7d0d8da4017d0ef981770f63")
+			(footprints
+				(fp "Tesis*CY8CKIT*059*")
+			)
+			(fields
+				(field
+					(name "Reference") "A")
+				(field
+					(name "Value") "CY8CKIT-059_PSoC_5LP")
+				(field
+					(name "Footprint") "Tesis_DevKits:CY8CKIT-059_Target_J1_J2")
+				(field
+					(name "Datasheet") "https://www.infineon.com/assets/row/public/documents/30/44/infineon-cy8ckit-059-psoc-5lp-prototyping-kit-guide-usermanual-en.pdf?fileId=8ac78c8c7d0d8da4017d0ef981770f63")
+				(field
+					(name "Description") "Infineon CY8CKIT-059 PSoC 5LP prototyping kit target board, CY8C5888LTI-LP097 as selected by this project, with J1/J2 carrier headers.")
+			)
+			(pins
+				(pin
+					(num "J1.1")
+					(name "P2.0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.2")
+					(name "P2.1_/_LED")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.3")
+					(name "P2.2_/_SW")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.4")
+					(name "P2.3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.5")
+					(name "P2.4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.6")
+					(name "P2.5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.7")
+					(name "P2.6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.8")
+					(name "P2.7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.9")
+					(name "P12.7_/_UART_TX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.10")
+					(name "P12.6_/_UART_RX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.11")
+					(name "P12.5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.12")
+					(name "P12.4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.13")
+					(name "P12.3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.14")
+					(name "P12.2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.15")
+					(name "P12.1_/_I2C_SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.16")
+					(name "P12.0_/_I2C_SCL")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.17")
+					(name "P1.0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.18")
+					(name "P1.1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.19")
+					(name "P1.2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.20")
+					(name "P1.3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.21")
+					(name "P1.4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.22")
+					(name "P1.5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.23")
+					(name "P1.6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.24")
+					(name "P1.7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1.25")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "J1.26")
+					(name "VDDIO")
+					(type "power_in")
+				)
+				(pin
+					(num "J2.1")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "J2.2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "J2.3")
+					(name "RESET")
+					(type "input")
+				)
+				(pin
+					(num "J2.4")
+					(name "P0.7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.5")
+					(name "P0.6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.6")
+					(name "P0.5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.7")
+					(name "P0.4_/_BYPASS_CAP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.8")
+					(name "P0.3_/_BYPASS_CAP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.9")
+					(name "P0.2_/_BYPASS_CAP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.10")
+					(name "P0.1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.11")
+					(name "P0.0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.12")
+					(name "P15.5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.13")
+					(name "P15.4_/_CMOD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.14")
+					(name "P15.3_/_XTAL_IN")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.15")
+					(name "P15.2_/_XTAL_OUT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.16")
+					(name "P15.1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.17")
+					(name "P15.0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.18")
+					(name "P3.7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.19")
+					(name "P3.6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.20")
+					(name "P3.5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.21")
+					(name "P3.4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.22")
+					(name "P3.3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.23")
+					(name "P3.2_/_BYPASS_CAP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.24")
+					(name "P3.1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.25")
+					(name "P3.0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.26")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Tesis_DevKits")
+			(part "ESP32-DevKitC_V4_WROOM_38Pin")
+			(description "Espressif ESP32-DevKitC V4, 38-pin WROOM/SOLO variant. GPIO6-GPIO11 are marked as internal-flash pins; GPIO16/GPIO17 are not available on WROVER variants.")
+			(docs "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html")
+			(footprints
+				(fp "Tesis*ESP32*DevKitC*V4*")
+			)
+			(fields
+				(field
+					(name "Reference") "A")
+				(field
+					(name "Value") "ESP32-DevKitC_V4_WROOM_38Pin")
+				(field
+					(name "Footprint") "Tesis_DevKits:ESP32-DevKitC_V4_38Pin")
+				(field
+					(name "Datasheet") "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html")
+				(field
+					(name "Description") "Espressif ESP32-DevKitC V4, 38-pin WROOM/SOLO variant. GPIO6-GPIO11 are marked as internal-flash pins; GPIO16/GPIO17 are not available on WROVER variants.")
+			)
+			(pins
+				(pin
+					(num "J2.1")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "J2.2")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "J2.3")
+					(name "GPIO36_/_VP")
+					(type "input")
+				)
+				(pin
+					(num "J2.4")
+					(name "GPIO39_/_VN")
+					(type "input")
+				)
+				(pin
+					(num "J2.5")
+					(name "GPIO34")
+					(type "input")
+				)
+				(pin
+					(num "J2.6")
+					(name "GPIO35")
+					(type "input")
+				)
+				(pin
+					(num "J2.7")
+					(name "GPIO32")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.8")
+					(name "GPIO33")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.9")
+					(name "GPIO25")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.10")
+					(name "GPIO26")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.11")
+					(name "GPIO27")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.12")
+					(name "GPIO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.13")
+					(name "GPIO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.14")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "J2.15")
+					(name "GPIO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.16")
+					(name "GPIO9_/_D2_[FLASH]")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.17")
+					(name "GPIO10_/_D3_[FLASH]")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.18")
+					(name "GPIO11_/_CMD_[FLASH]")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J2.19")
+					(name "5V")
+					(type "power_in")
+				)
+				(pin
+					(num "J3.1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "J3.2")
+					(name "GPIO23")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.3")
+					(name "GPIO22")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.4")
+					(name "GPIO1_/_TX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.5")
+					(name "GPIO3_/_RX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.6")
+					(name "GPIO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.7")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "J3.8")
+					(name "GPIO19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.9")
+					(name "GPIO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.10")
+					(name "GPIO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.11")
+					(name "GPIO17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.12")
+					(name "GPIO16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.13")
+					(name "GPIO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.14")
+					(name "GPIO0_/_BOOT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.15")
+					(name "GPIO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.16")
+					(name "GPIO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.17")
+					(name "GPIO8_/_D1_[FLASH]")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.18")
+					(name "GPIO7_/_D0_[FLASH]")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3.19")
+					(name "GPIO6_/_CLK_[FLASH]")
+					(type "bidirectional")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+		(library
+			(logical "Tesis_DevKits")
+			(uri "${KIPRJMOD}/Tesis_DevKits.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/+3V3_ESP")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.1")
+				(pinfunction "3V3_J2.1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/AMUX_CAP")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.21")
+				(pinfunction "P1.4_J1.21")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/BP_GAIN_ADJ")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/BP_M")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.22")
+				(pinfunction "P3.3_J2.22")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/BP_OUT")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.18")
+				(pinfunction "P3.7_J2.18")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/BUTTON_IN")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.12")
+				(pinfunction "P12.4_J1.12")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/GEO_IN_N")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.23")
+				(pinfunction "P1.6_J1.23")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/GEO_IN_P")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.24")
+				(pinfunction "P1.7_J1.24")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.25")
+				(pinfunction "GND_J1.25")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A1")
+				(pin "J2.2")
+				(pinfunction "GND_J2.2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A1")
+				(pin "J2.26")
+				(pinfunction "GND_J2.26")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A2")
+				(pin "J2.14")
+				(pinfunction "GND_J2.14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A2")
+				(pin "J3.1")
+				(pinfunction "GND_J3.1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A2")
+				(pin "J3.7")
+				(pinfunction "GND_J3.7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/LED_ANODE")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/LED_OUT")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.19")
+				(pinfunction "P1.2_J1.19")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/LP_M")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.8")
+				(pinfunction "P0.3_/_BYPASS_CAP_J2.8")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/LP_OUT")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.10")
+				(pinfunction "P0.1_J2.10")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/PGA_OUT")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.21")
+				(pinfunction "P3.4_J2.21")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/PSOC_SYNC_IN")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.22")
+				(pinfunction "P1.5_J1.22")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "A2")
+				(pin "J2.11")
+				(pinfunction "GPIO27_J2.11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "/PSOC_UART_RX")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.1")
+				(pinfunction "P2.0_J1.1")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "A2")
+				(pin "J2.10")
+				(pinfunction "GPIO26_J2.10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "/PSOC_UART_TX_OD")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.9")
+				(pinfunction "P12.7_/_UART_TX_J1.9")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "A2")
+				(pin "J2.9")
+				(pinfunction "GPIO25_J2.9")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/PSOC_VDD_5V")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.1")
+				(pinfunction "VDD_J2.1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/SD_CS")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.4")
+				(pinfunction "P2.3_J1.4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J5")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/SD_MISO")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.7")
+				(pinfunction "P2.6_J1.7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J5")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "/SD_MOSI")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.6")
+				(pinfunction "P2.5_J1.6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J5")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "/SD_SCK")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.5")
+				(pinfunction "P2.4_J1.5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J5")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "/SE_OUT")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.8")
+				(pinfunction "P2.7_J1.8")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/SUM_M")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.6")
+				(pinfunction "P0.5_J2.6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "/SUM_OUT")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.11")
+				(pinfunction "P0.0_J2.11")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "/SYNC_EXT_IN")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.7")
+				(pinfunction "GPIO32_J2.7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "/VREF")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.19")
+				(pinfunction "P3.6_J2.19")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "/VREF_ADDER")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.4")
+				(pinfunction "P0.7_J2.4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "/VREF_BP")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.24")
+				(pinfunction "P3.1_J2.24")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "/VREF_LP")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.5")
+				(pinfunction "P0.6_J2.5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/VREF_PGA")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.25")
+				(pinfunction "P3.0_J2.25")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(A1-P0.2_{slash}_BYPASS_CAP-PadJ2.9)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.9")
+				(pinfunction "P0.2_/_BYPASS_CAP_J2.9")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(A1-P0.4_{slash}_BYPASS_CAP-PadJ2.7)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.7")
+				(pinfunction "P0.4_/_BYPASS_CAP_J2.7")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(A1-P1.0-PadJ1.17)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.17")
+				(pinfunction "P1.0_J1.17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(A1-P1.1-PadJ1.18)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.18")
+				(pinfunction "P1.1_J1.18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(A1-P1.3-PadJ1.20)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.20")
+				(pinfunction "P1.3_J1.20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(A1-P2.1_{slash}_LED-PadJ1.2)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.2")
+				(pinfunction "P2.1_/_LED_J1.2")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(A1-P2.2_{slash}_SW-PadJ1.3)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.3")
+				(pinfunction "P2.2_/_SW_J1.3")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(A1-P3.2_{slash}_BYPASS_CAP-PadJ2.23)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.23")
+				(pinfunction "P3.2_/_BYPASS_CAP_J2.23")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(A1-P3.5-PadJ2.20)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.20")
+				(pinfunction "P3.5_J2.20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(A1-P12.0_{slash}_I2C_SCL-PadJ1.16)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.16")
+				(pinfunction "P12.0_/_I2C_SCL_J1.16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(A1-P12.1_{slash}_I2C_SDA-PadJ1.15)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.15")
+				(pinfunction "P12.1_/_I2C_SDA_J1.15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(A1-P12.2-PadJ1.14)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.14")
+				(pinfunction "P12.2_J1.14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(A1-P12.3-PadJ1.13)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.13")
+				(pinfunction "P12.3_J1.13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(A1-P12.5-PadJ1.11)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.11")
+				(pinfunction "P12.5_J1.11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(A1-P12.6_{slash}_UART_RX-PadJ1.10)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.10")
+				(pinfunction "P12.6_/_UART_RX_J1.10")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(A1-P15.0-PadJ2.17)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.17")
+				(pinfunction "P15.0_J2.17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(A1-P15.1-PadJ2.16)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.16")
+				(pinfunction "P15.1_J2.16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(A1-P15.2_{slash}_XTAL_OUT-PadJ2.15)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.15")
+				(pinfunction "P15.2_/_XTAL_OUT_J2.15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(A1-P15.3_{slash}_XTAL_IN-PadJ2.14)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.14")
+				(pinfunction "P15.3_/_XTAL_IN_J2.14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(A1-P15.4_{slash}_CMOD-PadJ2.13)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.13")
+				(pinfunction "P15.4_/_CMOD_J2.13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(A1-P15.5-PadJ2.12)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.12")
+				(pinfunction "P15.5_J2.12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(A1-RESET-PadJ2.3)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J2.3")
+				(pinfunction "RESET_J2.3")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(A1-VDDIO-PadJ1.26)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "J1.26")
+				(pinfunction "VDDIO_J1.26")
+				(pintype "power_in+no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(A2-5V-PadJ2.19)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.19")
+				(pinfunction "5V_J2.19")
+				(pintype "power_in+no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(A2-EN-PadJ2.2)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.2")
+				(pinfunction "EN_J2.2")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(A2-GPIO0_{slash}_BOOT-PadJ3.14)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.14")
+				(pinfunction "GPIO0_/_BOOT_J3.14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(A2-GPIO1_{slash}_TX-PadJ3.4)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.4")
+				(pinfunction "GPIO1_/_TX_J3.4")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(A2-GPIO2-PadJ3.15)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.15")
+				(pinfunction "GPIO2_J3.15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(A2-GPIO3_{slash}_RX-PadJ3.5)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.5")
+				(pinfunction "GPIO3_/_RX_J3.5")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(A2-GPIO4-PadJ3.13)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.13")
+				(pinfunction "GPIO4_J3.13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(A2-GPIO5-PadJ3.10)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.10")
+				(pinfunction "GPIO5_J3.10")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(A2-GPIO6_{slash}_CLK_[FLASH]-PadJ3.19)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.19")
+				(pinfunction "GPIO6_/_CLK_[FLASH]_J3.19")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(A2-GPIO7_{slash}_D0_[FLASH]-PadJ3.18)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.18")
+				(pinfunction "GPIO7_/_D0_[FLASH]_J3.18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(A2-GPIO8_{slash}_D1_[FLASH]-PadJ3.17)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.17")
+				(pinfunction "GPIO8_/_D1_[FLASH]_J3.17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(A2-GPIO9_{slash}_D2_[FLASH]-PadJ2.16)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.16")
+				(pinfunction "GPIO9_/_D2_[FLASH]_J2.16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(A2-GPIO10_{slash}_D3_[FLASH]-PadJ2.17)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.17")
+				(pinfunction "GPIO10_/_D3_[FLASH]_J2.17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(A2-GPIO11_{slash}_CMD_[FLASH]-PadJ2.18)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.18")
+				(pinfunction "GPIO11_/_CMD_[FLASH]_J2.18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(A2-GPIO12-PadJ2.13)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.13")
+				(pinfunction "GPIO12_J2.13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(A2-GPIO13-PadJ2.15)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.15")
+				(pinfunction "GPIO13_J2.15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(A2-GPIO14-PadJ2.12)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.12")
+				(pinfunction "GPIO14_J2.12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(A2-GPIO15-PadJ3.16)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.16")
+				(pinfunction "GPIO15_J3.16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(A2-GPIO16-PadJ3.12)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.12")
+				(pinfunction "GPIO16_J3.12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(A2-GPIO17-PadJ3.11)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.11")
+				(pinfunction "GPIO17_J3.11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(A2-GPIO18-PadJ3.9)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.9")
+				(pinfunction "GPIO18_J3.9")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(A2-GPIO19-PadJ3.8)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.8")
+				(pinfunction "GPIO19_J3.8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(A2-GPIO21-PadJ3.6)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.6")
+				(pinfunction "GPIO21_J3.6")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(A2-GPIO22-PadJ3.3)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.3")
+				(pinfunction "GPIO22_J3.3")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(A2-GPIO23-PadJ3.2)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J3.2")
+				(pinfunction "GPIO23_J3.2")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(A2-GPIO33-PadJ2.8)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.8")
+				(pinfunction "GPIO33_J2.8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(A2-GPIO34-PadJ2.5)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.5")
+				(pinfunction "GPIO34_J2.5")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(A2-GPIO35-PadJ2.6)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.6")
+				(pinfunction "GPIO35_J2.6")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "83")
+			(name "unconnected-(A2-GPIO36_{slash}_VP-PadJ2.3)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.3")
+				(pinfunction "GPIO36_/_VP_J2.3")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "84")
+			(name "unconnected-(A2-GPIO39_{slash}_VN-PadJ2.4)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "J2.4")
+				(pinfunction "GPIO39_/_VN_J2.4")
+				(pintype "input+no_connect")
+			)
+		)
+	)
+)
