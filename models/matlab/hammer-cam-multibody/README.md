@@ -1,4 +1,4 @@
-# Física loca — martillo de leva en Simscape Multibody
+# martillo de leva en Simscape Multibody
 
 Modelo dinámico del martillo de leva diseñado en `src/mecanica/cad`, para
 dimensionar el mecanismo que genera la fuente sísmica del ensayo MASW.

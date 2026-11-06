@@ -161,7 +161,7 @@ el borde de la máscara, así que la L efectiva es ~3 % mayor que la de la tabla
 Datos medidos: c ≈ 170 m/s a 7 Hz, c ≈ 85 m/s a 15 Hz, meseta 80–90 m/s entre
 15 y 50 Hz.
 
-**SUPUESTO DECLARADO — extrapolación por debajo de 7 Hz.** No hay dato medido
+**SUPUESTO DECLARADO, extrapolación por debajo de 7 Hz.** No hay dato medido
 debajo de 7 Hz. Se usan dos ramas que acotan el problema:
 
 - **E1 (conservadora)**: c satura en 170 m/s para f < 7 Hz. Equivale a suponer
@@ -222,7 +222,7 @@ Esta es la cuenta central del plan: cuántos dB faltan y de dónde salen.
 ### 3.1 Costo de la cadena analógica
 
 Modelo declarado: SM-24 con f_n = 4,5 Hz y amortiguamiento ζ = 0,7 (**SUPUESTO
-— el ζ real depende del shunt, verificar**), en serie con el HPF RC de diseño de
+, el ζ real depende del shunt, verificar**), en serie con el HPF RC de diseño de
 1 polo a 6,5 Hz. Respuesta relativa a la banda plana:
 
     |H_geo(f)| = r² / √((1−r²)² + (2ζr)²),  r = f/4,5
@@ -274,7 +274,7 @@ primero; no los reemplaza.
 
 ---
 
-## 4. Escenario A — PROFUNDO (20–80 m)
+## 4. Escenario A: PROFUNDO (20–80 m)
 
 ### 4.1 ¿Es posible con martillo?
 
@@ -336,7 +336,7 @@ línea P es basura interpretable, que es peor que ninguna línea.
 aperture)` toma `dx` escalar. Hay que llamarla con **dx = 4** y **aperture = 56**
 para la línea P, y con los valores propios de cada sub-arreglo en los demás
 casos. Pasarle el dx global de 2 m declararía resolubles puntos que están
-aliaseados — sería la novena cara de la trampa de la métrica que HALLAZGOS §1
+aliaseados, sería la novena cara de la trampa de la métrica que HALLAZGOS §1
 documenta ocho veces.
 
 ### 4.3 Lo que la línea P entrega, según cómo salga la validación
@@ -356,7 +356,7 @@ apertura para el caso bueno.
 
 ---
 
-## 5. Escenario B — SUPERFICIAL / ALTA RESOLUCIÓN (2–25 m, dx ≈ 1 m)
+## 5. Escenario B: SUPERFICIAL / ALTA RESOLUCIÓN (2–25 m, dx ≈ 1 m)
 
 ### 5.1 Qué parte de B es nueva y qué parte ya está hecha
 
@@ -420,7 +420,7 @@ hay que agregarlo o filtrarlo a mano al armar la curva.
 | valor si sale | +6 a +12 m de profundidad confiable | cierra el rango 0–2 m y estabiliza la inversión |
 | valor si no sale | resultado negativo limpio y publicable | igual sale |
 
-**Recomendación**: hacer las dos, en ese orden de prioridad — pero con la
+**Recomendación**: hacer las dos, en ese orden de prioridad, pero con la
 validación de §7 **antes** de comprometer las 5,6 h de la línea P. Total: 5,6 h
 (línea P con n escalonado, que ya incluye los 8 offsets de la prueba T2) +
 2,6 h (línea N) + ~0,4 h (T1) + ~0,5 h de armado + ~0,6 h de proceso en el campo
@@ -532,8 +532,8 @@ saturar; verificar el rango dinámico antes de comprometerse.
   en 5 Hz, después de apilar.
 - **Criterio 2 (el que separa señal de ruido coherente)**: apilar 2, 4, 8 y 16
   golpes y verificar que la SNR sube **como 10·log₁₀ N** (+3,0 dB por
-  duplicación). El ruido correlacionado con el trigger — diafonía, transitorio de
-  alimentación, rebote de la placa — **apila igual de bien que la señal** y por
+  duplicación). El ruido correlacionado con el trigger, diafonía, transitorio de
+  alimentación, rebote de la placa, **apila igual de bien que la señal** y por
   eso el espectro por sí solo no lo distingue. Si la curva se aplana antes de
   N = 16, lo que se está apilando no es movimiento del terreno.
 - **Comparación mazo vs peso**: la diferencia medida en dB a 5 Hz contra la
@@ -571,16 +571,16 @@ falla → se cancela la línea P, se hace la línea N, y el resultado negativo s
 reporta con las cuentas de §2.2 como demostración de que el límite es físico y
 no de procesamiento.
 
-### 7.4 Prueba pasiva — y por qué hoy no se puede hacer la buena
+### 7.4 Prueba pasiva: y por qué hoy no se puede hacer la buena
 
 **ReMi, ESAC y SPAC clásico requieren registro SIMULTÁNEO en varios
 receptores.** El ruido ambiental no es repetible, así que la síntesis del
-arreglo moviendo un geófono — que es lo que hace posible toda la geometría
-activa de este plan — **no funciona en absoluto** para métodos pasivos. Y
+arreglo moviendo un geófono, que es lo que hace posible toda la geometría
+activa de este plan, **no funciona en absoluto** para métodos pasivos. Y
 `metadata.json` confirma `n_slaves = 2`: un GEO y un HAMMER. Con un solo
 receptor, las alternativas son estas y en este orden:
 
-**(a) PSD de estación única — 30 min, hacible hoy, informativa pero no
+**(a) PSD de estación única, 30 min, hacible hoy, informativa pero no
 concluyente.** Registrar 30 min de ruido ambiental con el geófono plantado en el
 sitio, en encadenado a SD (27,6 s validados por registro → ~65 registros).
 Procesar con Welch, ventanas de 27,6 s con 50 % de solape, y comparar contra la
@@ -590,7 +590,7 @@ entrada terminada en su impedancia. Responde **"¿existe energía ambiental entr
 para cualquier método pasivo posterior. **No** da velocidad de fase: un solo
 canal no tiene información de número de onda.
 
-**(b) SPAC de dos estaciones — requiere construir un segundo nodo GEO.** Es la
+**(b) SPAC de dos estaciones, requiere construir un segundo nodo GEO.** Es la
 opción que sí daría c(f) a baja frecuencia. Con dos verticales separados r, se
 estima la coherencia del espectro cruzado y se ajusta
 
@@ -611,7 +611,7 @@ Protocolo: separaciones r = 4, 8, 12 y 20 m (cubren 3–12 Hz con solape).
 plantado y sincronización ⇒ ~30 min por separación, ~2 h las cuatro.
 Sincronización: la existente por ESP-NOW; el error de sincronismo entre nodos
 entra directamente como error de fase, así que hay que medirlo (a 5 Hz, 1 ms de
-desfase son 1,8° — tolerable; 20 ms son 36° — no).
+desfase son 1,8°, tolerable; 20 ms son 36°, no).
 
 Hardware: el nodo HAMMER tiene cadena PGA + Opa_LP **sin HPF** (README del
 PSoC), así que en principio podría alojar un segundo SM-24 y encima con mejor
@@ -667,7 +667,7 @@ dB a 8 Hz). Cualquier techo que se observe al apilar es ruido coherente o falta
 de repetibilidad de la fuente, no jitter.
 
 Presupuesto de jitter, útil cuando cambie el trigger (§9.3): σ para no perder
-más de 1 dB —
+más de 1 dB, 
 
 | banda a preservar | σ máximo admisible |
 |---|---|
@@ -681,9 +681,9 @@ O sea: la línea P (≤ 10 Hz) tolera casi 10 ms de jitter, y la línea N (hasta
 
 ### 8.3 Cuántos golpes, entonces
 
-Con los tres insumos —retorno decreciente (§8.1), jitter no vinculante (§8.2) y
+Con los tres insumos, retorno decreciente (§8.1), jitter no vinculante (§8.2) y
 sobre todo el hecho medido de que **los golpes son casi gratis y los offsets no**
-(§1.3)— la conclusión no es la habitual:
+(§1.3), la conclusión no es la habitual:
 
 - El argumento clásico "no pases de N porque el retorno decrece" **no es el
   vinculante acá**. Con t_golpe ≈ 5 s, pasar de 20 a 40 golpes cuesta 100 s
@@ -774,7 +774,7 @@ energía** que el mazo de 5 kg (294 vs 250 J) y sin embargo **2,2× el momento**
 **La comparación que cierra la discusión**: +14,0 dB por cambiar la fuente
 equivale a **N = 10^(14/10) = 25 veces más golpes**, o sea pasar de 16 a 400
 golpes por offset. A 5 s por golpe serían 33 min por offset, contra 12 min de
-overhead — y encima con la fatiga del operador degradando la repetibilidad, que
+overhead, y encima con la fatiga del operador degradando la repetibilidad, que
 es lo que sí pone un techo al apilado.
 
 **Recomendación de fuente:**
@@ -833,7 +833,7 @@ solo se diferencia de ellos en que **incluye los offsets de 10 a 16 m**. La
 inferencia es directa: esos offsets no aportan, contaminan.
 
 Razón física: a 10 m de offset, la onda superficial todavía no está desarrollada
-para las frecuencias bajas (a 8 Hz, λ = 18,8 m, o sea x/λ = 0,53 — medio ciclo,
+para las frecuencias bajas (a 8 Hz, λ = 18,8 m, o sea x/λ = 0,53, medio ciclo,
 campo cercano puro), y ahí dominan la onda de cuerpo directa y los modos
 superiores. Al mezclarlos en una sola apertura, ensucian toda la imagen.
 
@@ -861,7 +861,7 @@ parte somera, que HALLAZGOS §10.2 identifica como la peor determinada del perfi
 arreglos distintos, no uno solo mal mezclado.
 
 **Reinversión del ahorro**: no en más golpes (§8.3), sino en offsets **más allá
-de 50 m** — pero **solo si** la validación de §7 sale positiva. Si f_min sigue
+de 50 m**, pero **solo si** la validación de §7 sale positiva. Si f_min sigue
 en 7,5 Hz, λ_max se queda en 22 m y ahí L ≥ 14,7 m (perm) / 22 m (cons) ya
 alcanza: alargar el tendido no aporta nada y el ahorro debe ir a la línea N.
 Esa condicionalidad es el nudo del árbol de decisión de §12.
@@ -893,21 +893,21 @@ que revisarlo (y con dx = 1 m tendría sentido hacerlo).
 
 ### Antes de salir (banco, ~3 h)
 
-- [ ] **U1** — Caracterizar la cadena GEO con tonos de 2 a 15 Hz. Tabla dB vs f.
+- [ ] **U1**, Caracterizar la cadena GEO con tonos de 2 a 15 Hz. Tabla dB vs f.
 - [ ] Si el corte está en 6,5 Hz: **bajarlo a ~2 Hz**, volver a medir, y
       verificar que el PGA no sature ni derive (§7.1).
-- [ ] **U5** — Probar si el canal HAMMER admite un SM-24 (impedancia, ganancia).
+- [ ] **U5**, Probar si el canal HAMMER admite un SM-24 (impedancia, ganancia).
 - [ ] Fabricar/montar: placa de acero, guía vertical del peso, piezo de trigger.
 - [ ] Pesar el mazo y el peso; medir la altura de caída (**U2**).
 - [ ] Configurar registro de **8 s post-trigger + 1 s pre-trigger** y verificar
       que el encadenado a SD funciona a ese largo.
 - [ ] Verificar que la autocalibración PI corre y converge antes de cada serie
       (es parte del overhead de 12 min; cronometrarla para ver si se puede
-      recortar — es la palanca de tiempo más grande de todo el plan).
+      recortar, es la palanca de tiempo más grande de todo el plan).
 - [ ] Cargar baterías. Marcar la cinta métrica cada metro entre 3 y 13 m y cada
       4 m entre 20 y 76 m.
 
-### Día de campo — bloque 1: validación (obligatorio, ~3,9 h con armado y proceso)
+### Día de campo: bloque 1: validación (obligatorio, ~3,9 h con armado y proceso)
 
 - [ ] Plantar el geófono en x = 40 m. Placa a 0 m, bien asentada y humedecida.
 - [ ] **Registro pasivo de 30 min** (U7) mientras se arma el resto. Sin fuente,
@@ -923,7 +923,7 @@ que revisarlo (y con dx = 1 m tendría sentido hacerlo).
 - [ ] **Procesar T2 en el campo**: pasabajos 12 Hz, imagen 2–10 Hz, máscara con
       dx = 4 y L = 28. Chequear los tres criterios de §7.3.
 
-### Bloque 2A — si T2 da GO (~2,7 h)
+### Bloque 2A: si T2 da GO (~2,7 h)
 
 - [ ] Completar la línea P: agregar x = 20, 56, 60, 64, 68, 72, 76 m (los de 24
       a 52 ya están de T2). Son 7 offsets nuevos → L = 56 m, 15 en total.
@@ -937,14 +937,14 @@ que revisarlo (y con dx = 1 m tendría sentido hacerlo).
       respecto del resto de la línea (2,6 dB en el tramo de 44–52 m).
 - [ ] Anotar por serie: masa, altura, punta, número de golpes, incidencias.
 
-### Bloque 2B — si T2 da NO-GO (~2,6 h)
+### Bloque 2B: si T2 da NO-GO (~2,6 h)
 
 - [ ] Cancelar la línea P. Documentar cuál de los tres criterios falló y con qué
       número: es un resultado negativo publicable y hay que reportarlo con las
       cuentas de §2.2.
 - [ ] Ejecutar directamente la línea N.
 
-### Bloque 3 — línea N (~2,6 h, hacerla siempre)
+### Bloque 3: línea N (~2,6 h, hacerla siempre)
 
 - [ ] Plantar la placa en 0. Offsets x = 3, 4, 5, …, 13 m (11 posiciones,
       dx = 1 m).
@@ -959,7 +959,7 @@ que revisarlo (y con dx = 1 m tendría sentido hacerlo).
 - [ ] Fotografiar el tendido y anotar coordenadas de los extremos.
 - [ ] Volcar todo y verificar la integridad antes de levantar el equipo.
 
-### Procesamiento — condiciones que NO son opcionales
+### Procesamiento: condiciones que NO son opcionales
 
 - [ ] Pasabajos a 12–15 Hz en la línea P **antes** de la transformada (§4.2).
 - [ ] `resolvable_mask` con el (dx, L) **propio de cada línea**: (4; 56) para P,
@@ -1005,7 +1005,7 @@ t_golpe = 30 s para peso caído y 5 s para mazo:
 
 Si sobrara tiempo (por ejemplo si el overhead por offset resulta menor a los
 12 min medidos), la extensión de mayor valor es **x = 56, 60, 64, 68, 72 m**,
-5 offsets × 1080 s = **1,50 h**, que lleva la apertura de 28 a 48 m — pero solo
+5 offsets × 1080 s = **1,50 h**, que lleva la apertura de 28 a 48 m, pero solo
 tiene sentido **después** de que T2 haya dado GO, nunca antes.
 
 **Lo que NO hay que hacer con medio día:**

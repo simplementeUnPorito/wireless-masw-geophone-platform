@@ -67,7 +67,7 @@ enchufada.
 escribe `--transcript` (le saca la hora y la dirección de adelante). Lo que **no**
 sirve es redirigir la salida por pantalla del propio banco a un archivo: esa
 reformatea la línea `RESUMEN`, ya no es lo que dijo el firmware, y `replay` la
-marca —con razón— como corrida incompleta.
+marca, con razón, como corrida incompleta.
 
 ## Modo manual
 

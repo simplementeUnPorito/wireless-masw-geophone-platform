@@ -1,4 +1,4 @@
-# UI Web — Checklist de pruebas de campo
+# UI Web: Checklist de pruebas de campo
 
 Validación de la interfaz web del maestro ESP32. Requiere hardware real:
 maestro en COM8, AP `GeoNetwork`, celular o PC conectado a `192.168.4.1`.
@@ -162,10 +162,10 @@ python "firmware/esp32/Nodo comunicación/simulate_hammer_dummy.py" \
 
 La UI debe mostrar `Hammer (S1)` sin el campo "Offset m".
 
-## Rango ADC — 4 configs (2026-07-07)
+## Rango ADC: 4 configs (2026-07-07)
 
 El dropdown "Rango ADC" de cada panel de esclavo ahora tiene 4 opciones
-(antes 2): `±2.5 V`, `±0.512 V`, `±1.024 V`, `±0.625 V` — códigos 1..4,
+(antes 2): `±2.5 V`, `±0.512 V`, `±1.024 V`, `±0.625 V`, códigos 1..4,
 `cfg.ADC_CONFIGS` en `config.js`. Todas a la misma Fs (2604 Hz), asi que no
 hace falta re-sincronizar nada al cambiar de rango.
 
@@ -180,7 +180,7 @@ validó el path navegador→maestro→esclavo→PSoC con el round-trip real
 ±2.5→±0.512→±2.5 desde el dropdown de la UI publicada (indicador `Current:`
 actualizado + punto ACK verde en ambos sentidos). Veredictos en la matriz.
 
-## Intensidad de señal (RSSI) — 2026-07-07
+## Intensidad de señal (RSSI): 2026-07-07
 
 Dos indicadores nuevos:
 
@@ -188,7 +188,7 @@ Dos indicadores nuevos:
   (`esp_wifi_ap_get_sta_list`), en la barra de estado (`WiFi interfaz: X
   dBm (N cliente/s)`).
 - **Esclavo <-> maestro**: RSSI de ESP-NOW por nodo (sniffer promiscuo
-  filtrando Action frames por MAC origen — ESP-NOW no expone RSSI en el
+  filtrando Action frames por MAC origen, ESP-NOW no expone RSSI en el
   callback normal de este core), en cada panel de esclavo junto al MAC.
 
 Implementación: `master/src/link_rssi.h`. El maestro reporta por WS (JSON
@@ -199,19 +199,19 @@ crítica de captura. La UI se queda con el último valor mostrado hasta
 volver a IDLE.
 
 **Cerrado 2026-07-12 (E14)**: en la UI real publicada se observaron ambos
-indicadores con valores reales — `WiFi interfaz: -27 dBm (1 cliente/s)` en la
-barra de estado y `RSSI: -16 dBm` junto al MAC en el panel del esclavo Geo1 —
+indicadores con valores reales, `WiFi interfaz: -27 dBm (1 cliente/s)` en la
+barra de estado y `RSSI: -16 dBm` junto al MAC en el panel del esclavo Geo1, 
 antes, durante y después de una captura completa de 512 lotes desde la UI
 (el panel conserva el último valor durante la captura, como está diseñado).
 Veredicto E14 en la matriz.
 
-## Descarga sin bajar — beforeunload (2026-07-07)
+## Descarga sin bajar: beforeunload (2026-07-07)
 
 Si hay una captura preservada o en el buffer en vivo cuya firma todavía no
 forma parte de un ZIP exportado con éxito, cerrar/recargar la pestaña
 dispara el diálogo nativo de confirmación del navegador (`beforeunload`).
 Implementado en `app.js` (`hasUnexportedData()` + listener al final del
-archivo) — se recalcula al vuelo comparando `preservedCaptures` contra
+archivo), se recalcula al vuelo comparando `preservedCaptures` contra
 `exportedCaptureSignatures` (un `Set` que se llena en `onExportRequested`
 tras un `downloadBlob` exitoso), no es un flag manual que se pueda
 desincronizar.
@@ -222,8 +222,8 @@ captura de 512 lotes sin exportar, un `dispatchEvent(new Event('beforeunload',
 activo); tras exportar el ZIP con éxito, el mismo dispatch devolvió
 `defaultPrevented=false` (guard limpio). El dispatch sintético ejecuta el
 listener real de `app.js` sin abrir el diálogo nativo (que bloquearía la
-automatización del navegador). La única parte no automatizable — ver el
-diálogo nativo en pantalla — queda como gesto manual trivial del operador,
+automatización del navegador). La única parte no automatizable, ver el
+diálogo nativo en pantalla, queda como gesto manual trivial del operador,
 con la lógica subyacente ya validada en ambos sentidos.
 
 ## Estado frente al cierre pre-campo (2026-07-12)

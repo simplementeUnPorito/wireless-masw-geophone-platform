@@ -1,4 +1,4 @@
-# masterS3 — gateway ESP32-S3
+# masterS3: gateway ESP32-S3
 
 Maestro único soportado para los nodos `slaveS3`. Coordina ESP-NOW, expone la
 interfaz web desde LittleFS y transporta paquetes binarios por USB hacia MATLAB.

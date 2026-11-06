@@ -521,7 +521,7 @@ cobertura queda en 0,72, apenas por encima del gate; no es un default defendible
 
 Siete ataques sobre el pipeline completo (`adversarial.py --rapido`, park).
 
-**SOBREVIVE — c(f) es una propiedad del dato, no del metodo:**
+**SOBREVIVE, c(f) es una propiedad del dato, no del metodo:**
 
 | ataque | dispersion mediana en 12-30 Hz |
 |---|---|
@@ -532,7 +532,7 @@ Dos resultados negativos verificados y son los mas importantes del benchmark:
 sobre c ~ 85-170 m/s, una dispersion de 2 m/s entre metodos completamente
 distintos dice que la curva la pone el dato.
 
-**NO SOBREVIVE — Vs(z) es el eslabon debil, ahora cuantificado:**
+**NO SOBREVIVE, Vs(z) es el eslabon debil, ahora cuantificado:**
 
 | ataque | efecto |
 |---|---|

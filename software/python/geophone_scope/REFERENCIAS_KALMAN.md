@@ -1,15 +1,15 @@
-# Referencias — deconvolución Kalman+RTS y picking de dispersión
+# Referencias: deconvolución Kalman+RTS y picking de dispersión
 
 Bibliografía verificada para el trabajo descrito en `Kalman design notes`.
 
 **Cómo leer esta tabla.** Cada entrada lleva un estado explícito:
 
-- **VERIFICADO** — se encontró la fuente y dice lo que acá se afirma. Cuando
+- **VERIFICADO**, se encontró la fuente y dice lo que acá se afirma. Cuando
   dice «texto completo», se leyó el artículo; cuando dice «metadatos», se
   confirmó autoría/revista/DOI pero **no** el contenido interno.
-- **PROBABLE** — consistente con la literatura, pero no se verificó la fuente
+- **PROBABLE**, consistente con la literatura, pero no se verificó la fuente
   primaria. **Verificar antes de citar en la tesis.**
-- **NO VERIFICADO** — se menciona porque alguien lo va a buscar, pero no está
+- **NO VERIFICADO**, se menciona porque alguien lo va a buscar, pero no está
   confirmado. **No citar.**
 
 Esta distinción no es burocracia: es lo que evita que una cita inventada llegue
@@ -26,7 +26,7 @@ al documento final.
 ### 1.1 Lo que dice Ma et al. (2023), verificado
 
 Respuesta del geófono a **aceleración** del suelo (entrada = aceleración,
-salida = tensión) — **ésta es la forma que se usa en este proyecto**:
+salida = tensión), **ésta es la forma que se usa en este proyecto**:
 
 ```
 H_a(s) = −G·s / (s² + 2γ₀ω₀s + ω₀²)
@@ -39,7 +39,7 @@ para que nadie las mezcle:
 H_v(s) = −G·s² / (s² + 2γ₀ω₀s + ω₀²)
 ```
 
-Compensador de extensión de banda — pasa-todo menos pasa-banda, realizado en
+Compensador de extensión de banda, pasa-todo menos pasa-banda, realizado en
 Sallen-Key con restador:
 
 ```
@@ -79,7 +79,7 @@ models\matlab\AnalisisCircuito\
 
 ⚠ La tanda del **20/07/2026** (`Osciloscopio_descartado_2026-07-20_BP_43k`, con
 Rbp = 8200 Ω) está **descartada**. Su `zeta_realizada_componentes = 83,661` **no
-es un objetivo de diseño** — es lo que realizaba el circuito con la resistencia
+es un objetivo de diseño**, es lo que realizaba el circuito con la resistencia
 equivocada. La tanda calibrada del 21/07 da 0,25. Lectura autoritativa en
 `docs/Primera Presentación/latex-historial/secciones/09_etapa_paper_caracterizacion.tex`.
 
@@ -105,7 +105,7 @@ equivocada. La tanda calibrada del 21/07 da 0,25. Lectura autoritativa en
 | Tikhonov / curva-L en identificación de fuerzas | **PROBABLE** | Estándar del área; se reporta que la curva-L puede fallar con dos codos y que Tikhonov tiende a sobre-suavizar. **Verificar cada paper antes de citar** |
 | Ceros límite `z²+4z+1` para grado relativo 3 | **NO VERIFICADO** | **Calcularlo numéricamente en vez de citarlo** — es más convincente y no arriesga una cita falsa |
 
-### 2.1 Xi et al. (2025) — qué se sabe y qué NO
+### 2.1 Xi et al. (2025): qué se sabe y qué NO
 
 **Verificado** (metadatos vía Crossref sobre el DOI; abstract indexado; registro
 ADS `2025MSSP..22411964X`): el artículo existe, el DOI es correcto, y el volumen
@@ -116,7 +116,7 @@ Del abstract, verificado:
 - El método es **ERTSS-PSO**: RTS *extendido* combinado con *particle swarm
   optimization*.
 - Identifica la excitación externa **desde la respuesta de voltaje** del
-  cosechador piezoeléctrico — un solo canal eléctrico, análogo estructural al
+  cosechador piezoeléctrico, un solo canal eléctrico, análogo estructural al
   caso de este proyecto.
 - La modificación declarada son **ventanas deslizantes parcialmente solapadas**,
   para eliminar el error entre ventanas contiguas.
@@ -125,7 +125,7 @@ Del abstract, verificado:
   experimento con placa laminada piezoeléctrica circular.
 - Reporta **≥ 9 % de mejora de precisión** frente a métodos existentes.
 
-⚠ **NO ACCEDIDO — texto completo** (paywall Elsevier; Semantic Scholar devuelve
+⚠ **NO ACCEDIDO, texto completo** (paywall Elsevier; Semantic Scholar devuelve
 `abstract: null`). Por lo tanto **se desconocen y NO deben citarse**: la
 formulación exacta del estado aumentado, cómo modelan la excitación desconocida,
 **qué optimiza el PSO** (no asumir que sintoniza Q y R), la elección de Q y R,
@@ -138,12 +138,12 @@ versión extendida ni el PSO, y el RTS lineal clásico es exacto (óptimo MMSE).
 El precedente vale como **prueba de concepto de que un smoother de intervalo
 recupera la excitación desde un único canal de salida**, no como receta a copiar.
 
-### 2.2 Maes et al. (2016) — el instrumento anti-fabricación
+### 2.2 Maes et al. (2016): el instrumento anti-fabricación
 
 Es la referencia que da respaldo directo al requisito de «no inventar
 información». Lo verificado en texto completo:
 
-- **§2.3 — ceros y polos.** La transferencia de un sistema modal tiene la forma
+- **§2.3, ceros y polos.** La transferencia de un sistema modal tiene la forma
   `s^q · Π(s²+k₁ₙs+k₀ₙ) / Π(s²+2ξωs+ω²)`, con **q = 0 para
   desplazamiento/deformación, q = 1 para velocidad, q = 2 para aceleración**:
   o sea `q` ceros en el origen. Los polos dependen solo de ω y ξ; **los ceros
@@ -165,7 +165,7 @@ información». Lo verificado en texto completo:
   Traducción: **Q no es un parámetro libre inocuo**.
 - ⚠ **Advertencia crítica:** bajo error de modelado las estimaciones dejan de
   ser insesgadas y de mínima varianza, y **`P` deja de ser la covarianza real
-  del error** — queda optimista. Las Ecs. (67)–(70) sí siguen valiendo.
+  del error**, queda optimista. Las Ecs. (67)–(70) sí siguen valiendo.
   **Conclusión operativa: la barra de error defendible se calcula
   analíticamente por la Ec. (70), no se lee de `P`.**
 
@@ -190,7 +190,7 @@ es lo mismo que *extraer `c(f)`*.
 | **Shen, Wang, Wang, Xu & Cheng (2015).** *Resolution equivalence of dispersion-imaging methods for noise-free high-frequency surface-wave data*. *J. Appl. Geophys.* 122:167–171 | **PROBABLE** (autoría con confianza media) | — | **La advertencia más importante.** Ver §3.5 |
 | **Yao et al. (2023).** *Earth and Space Science*. DOI [10.1029/2023EA003198](https://doi.org/10.1029/2023EA003198) | **PROBABLE** | ambos | Combina τ-p de alta resolución con clustering no supervisado |
 
-### 3.1 Wang (2021) y Xu (2024) — dos aclaraciones que evitan un error de cita
+### 3.1 Wang (2021) y Xu (2024): dos aclaraciones que evitan un error de cita
 
 **Aclaración 1: la URL de Frontiers `10.3389/feart.2024.1379668` ES Xu et al.
 (2024) sobre la cuenca de Qaidam.** No son dos referencias independientes.
@@ -204,7 +204,7 @@ energía por frecuencia** dentro de cada zona modal → **filtrado y suavizado d
 Kalman**. Es decir, el Kalman corre **a lo largo del eje de frecuencia, sobre la
 secuencia de picks, DESPUÉS del argmax**, como suavizador y rechazo de outliers.
 
-Xu 2024 lo reaplica con redacción ambigua — literalmente solo dice *«Within
+Xu 2024 lo reaplica con redacción ambigua, literalmente solo dice *«Within
 different mode regions, Kalman filtering is applied to the dispersion energy to
 eliminate noise interference»* y luego *«searching for the maximum value at each
 frequency»*. **Ninguno de los dos publica el modelo de estado, la matriz de
@@ -217,7 +217,7 @@ extendiéndolo con…»*, **nunca** como *«proponemos por primera vez»*):
 
 1. **Formular el modelo de estado.** Se elige **lentitud** `x_f = [p, dp/df]`
    con `p = 1/c`, porque `p(f)` es mucho más suave que `c(f)`.
-2. **Meter las cotas físicas del arreglo dentro del filtro** — `c ≥ 2Δx·f`
+2. **Meter las cotas físicas del arreglo dentro del filtro**, `c ≥ 2Δx·f`
    (aliasing espacial) y `c ≤ L·f` (resolución) como *gating* de la innovación o
    como restricciones de desigualdad. Nadie lo hace y es específico de arreglos
    chicos. **Es el ángulo más fuerte.**
@@ -235,7 +235,7 @@ interpolación wavelet ×4 existe porque tienen Δx = 40 m; **con Δx = 2 m no
 aporta nada**. Y el GMM 3D sobre una imagen de 21 trazas es mucho más frágil que
 con 50.
 
-### 3.2 PWS (Cheng et al. 2021) — el mejor costo/beneficio de imagen
+### 3.2 PWS (Cheng et al. 2021): el mejor costo/beneficio de imagen
 
 Peso de coherencia de fase instantánea, calculado para cada (f₀, v) del barrido:
 
@@ -268,9 +268,9 @@ Modificación trivial de implementar.
 ⚠ El aporte central del paper (procesar componentes Z y X por separado y
 combinar) **no aplica** con un solo componente vertical. La modificación
 energética sí. Sus datos activos (48 receptores @1 m, offset mínimo 6 m) son de
-escala comparable a este proyecto — buena noticia.
+escala comparable a este proyecto, buena noticia.
 
-### 3.4 Ridge/Hessiano (Hou et al. 2025) — el mejor upgrade inmediato del picker
+### 3.4 Ridge/Hessiano (Hou et al. 2025): el mejor upgrade inmediato del picker
 
 Filtro gaussiano multiescala → puntos de cresta por **autovalores del Hessiano**
 (detector tipo Frangi) → conexión por proximidad y continuidad direccional →
@@ -278,7 +278,7 @@ fusión de segmentos → orden modal. **Sin entrenamiento y sin interacción
 manual**, del modo fundamental al 8º. Resuelve exactamente el fallo del `argmax`
 actual: saltar de rama modal.
 
-### 3.5 Shen et al. (2015) — el límite es la apertura, no el algoritmo
+### 3.5 Shen et al. (2015): el límite es la apertura, no el algoritmo
 
 Resultado central: **para datos sin ruido, los métodos de imagen de dispersión
 son equivalentes en resolución.** La ganancia de HLRT y sparse-L1 aparece con
@@ -287,7 +287,7 @@ ruido y arreglos irregulares, **no como superresolución**.
 Con L = 40 m, `Δc ≈ c²/(f·L)`: a 10 Hz y 90 m/s son ~20 m/s. **HLRT y sparse-L1
 van a afilar el pico visualmente pero no crean información; el riesgo real es
 afilar un pico sesgado y creerle.** Por eso entran al plan como **comparación
-metodológica obligatoria** — mostrar que no mejoran es un resultado publicable —
+metodológica obligatoria**, mostrar que no mejoran es un resultado publicable, 
 y no como pipeline de producción.
 
 Corolario relacionado: con L = 40 m en 10–50 Hz es dudoso que haya **modos

@@ -46,7 +46,7 @@ caiga libre la leva tiene que apartarse. Los tres cambios:
 
    Esto importa porque **una leva de cara plana tiene que ser convexa**: la cara
    sólo puede tocar la envolvente exterior. Un escalón "a pique" al final de la
-   subida —lo intuitivo— no es realizable: la nariz sobresale y la cara la roza
+   subida, lo intuitivo, no es realizable: la nariz sobresale y la cara la roza
    al bajar. Con la intersección, la nariz se recorta sola justo hasta donde el
    seguidor en caída le permite, y el flanco de escape sale de la propia
    trayectoria de caída.
@@ -67,8 +67,8 @@ I_O · θ'' = τ(θ) = −g · (S_h·cos θ − S_f·sin θ)
 
 El contacto es **unilateral**: la leva sólo puede empujar. Estando en contacto,
 seguir a la leva exige la aceleración `θ''_leva`; la gravedad sola da `τ/I_O`.
-Cuando `θ''_leva < τ/I_O` haría falta que la leva *tirara* del seguidor —
-imposible— así que **ahí se suelta** y empieza la caída libre. Ése es el criterio
+Cuando `θ''_leva < τ/I_O` haría falta que la leva *tirara* del seguidor, 
+imposible, así que **ahí se suelta** y empieza la caída libre. Ése es el criterio
 correcto; usar un umbral sobre la posición pega el balancín al perfil y da
 resultados sin sentido (energía de impacto que no cierra con la disponible).
 

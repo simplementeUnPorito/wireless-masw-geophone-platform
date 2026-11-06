@@ -1,4 +1,4 @@
-# Resultado de la tanda calibrada — 2026-07-21
+# Resultado de la tanda calibrada: 2026-07-21
 
 ## Datos usados
 

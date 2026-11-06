@@ -1,4 +1,4 @@
-# Geophone Scope — Python/PyQt6
+# Geophone Scope: Python/PyQt6
 
 GUI de escritorio (reemplaza `InterfaceESP.m`). Funcionalmente equivalente a la
 interfaz MATLAB. Para trabajo de campo se prefiere la UI web del maestro ESP32;
@@ -101,8 +101,8 @@ En la ventana:
   `procesados\Canchita\filter_settings.json`;
 - **campañas con fs distinta** (3 s @ 2929 Hz del 3/7 y 10.59 s @ 1020 Hz del
   7/7, ventana larga para ver bajas frecuencias ~1 Hz): dentro de cada grupo
-  de distancia las capturas se resamplean (`resample_poly`) a una fs común —
-  la mínima del grupo, o la `fs comun` fijada en `Filtros` — y se alinean por
+  de distancia las capturas se resamplean (`resample_poly`) a una fs común, 
+  la mínima del grupo, o la `fs comun` fijada en `Filtros`, y se alinean por
   su trigger. Las capturas viejas de 3 s siguen aportando al promedio en el
   tramo donde tienen datos; la cola larga la definen solo las de 10.59 s (lo
   faltante queda en NaN, no se inventa señal). Nunca se descarta un grupo por
@@ -157,7 +157,7 @@ sub-pestañas:
    desajuste actualizándose. Parámetros: número de capas, iteraciones,
    anchos de búsqueda `bs`/`bh` (%), Poisson y densidad. El modelo inicial
    se genera solo con la regla Vs ≈ 1.09·c(λ=2z).
-3. **Perfil Vs**: el **Final Vs Model** — perfil de velocidad de corte vs
+3. **Perfil Vs**: el **Final Vs Model**, perfil de velocidad de corte vs
    profundidad del mejor modelo (verde) contra el inicial (gris), con el
    detalle de capas y `Guardar resultados (CSV)` (curva de dispersión +
    perfil).
@@ -165,7 +165,7 @@ sub-pestañas:
 **Modo automático**: el botón `Auto inversion` de la pestaña `Waterfall`
 corre las tres etapas sin interacción: calcula la imagen, extrae la curva
 con filtros de calidad (umbral de amplitud adaptativo, límites físicos del
-tendido — λ ≤ 1.5·apertura y λ ≥ 2·espaciado —, rechazo de outliers contra
+tendido, λ ≤ 1.5·apertura y λ ≥ 2·espaciado, , rechazo de outliers contra
 mediana móvil) e invierte. Todos los parámetros que eligió quedan visibles
 en los controles de la pestaña MASW, para poder revisarlos o repetir el
 proceso a mano paso a paso.
@@ -195,7 +195,7 @@ La salida por defecto queda en:
 ```
 
 Todo lo que genera la app (anotaciones, sesión, estado MASW, filtros,
-offsets de enfase, export `_procesado`) vive en `data\processed\` — nunca
+offsets de enfase, export `_procesado`) vive en `data\processed\`, nunca
 adentro de `data\raw\`, que contiene solo los datos crudos del hardware.
 Ambas carpetas de datos están ignoradas por Git (ver
 `field_review_data.py:_procesados_dir_for`).
@@ -254,7 +254,7 @@ Contenido principal:
 | `0xFD` | Status / HELLO esclavo |
 | `0xFE` | READY (n_slaves_ready) |
 
-**Nota:** `Fs` no tiene constante nominal en `config.py` — siempre viene del
+**Nota:** `Fs` no tiene constante nominal en `config.py`, siempre viene del
 HELLO del esclavo (el PSoC reporta 2604 Hz para `N=1` en el firmware actual). La app
 la lee de `PTYPE_STATUS` al arrancar.
 

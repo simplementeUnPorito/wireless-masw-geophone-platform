@@ -1,4 +1,4 @@
-# Benchmark del pipeline MASW — qué mejoró de verdad y qué no
+# Benchmark del pipeline MASW: qué mejoró de verdad y qué no
 
 Trabajo sobre `data/raw/Canchita` (607 golpes, 21 offsets de 10 a 50 m, dx = 2 m).
 **El baseline queda intacto**: `imaging.park` llama a
@@ -28,7 +28,7 @@ Todo es configurable por bloque y se puede activar o desactivar.
 
 ## 1. Hallazgos de datos (corrigen el dato, no solo lo miden)
 
-### 1.1 Distancias mal asignadas — 58 golpes en 5 carpetas
+### 1.1 Distancias mal asignadas: 58 golpes en 5 carpetas
 
 `discover_dataset` leía 30 m donde el nombre de carpeta y la anotación del
 usuario decían 26 o 28 m. Se resuelve por **voto de mayoría** entre tres
@@ -64,7 +64,7 @@ en el análisis sin descartar dato.
 
 ## 2. Lo que NO mejoró (resultados negativos, documentados)
 
-### 2.1 HRLRT — afila mucho y corre la cresta
+### 2.1 HRLRT: afila mucho y corre la cresta
 
 Sobre sintético dispersivo con `c(f) = 70 + 900/f`:
 
@@ -82,7 +82,7 @@ En el camino se encontró y corrigió un error de signo propio: el kernel de
 Radon debe ser `exp(-i·ω·x·p)`; con el signo invertido la imagen enfoca en
 112 m/s en vez de 90.
 
-### 2.2 Kalman — suavidad cosmética
+### 2.2 Kalman: suavidad cosmética
 
 | picker | suavidad | desvío bootstrap |
 |---|---|---|
@@ -93,10 +93,10 @@ Radon debe ser `exp(-i·ω·x·p)`; con el signo invertido la imagen enfoca en
 
 El Kalman parecía el mejor picker por lejos (suavidad 0,23). Su desvío de
 bootstrap lo desmiente: suaviza a través del ruido y aterriza en cualquier
-lado. Es literalmente el caso que el criterio anticipaba — cresta finísima que
+lado. Es literalmente el caso que el criterio anticipaba, cresta finísima que
 cambia radicalmente al quitar golpes. **Rechazado.**
 
-### 2.3 CWT — no reproduce el resultado visual en este pipeline
+### 2.3 CWT: no reproduce el resultado visual en este pipeline
 
 Con QC y alineación aplicados, sobre el mismo gather:
 
@@ -117,7 +117,7 @@ para la CWT, porque su salida es una coherencia con piso 1/√N (ver
 comparable, porque mide la reproducibilidad de la curva y es independiente de
 la normalización.
 
-### 2.4 Apilado y mute — aporte marginal
+### 2.4 Apilado y mute: aporte marginal
 
 Los apilados casi no cambian la imagen Park, y tiene sentido: Park usa solo la
 fase y descarta la amplitud. Sobre `pws_mu1` la diferencia entre `mean`,
@@ -134,7 +134,7 @@ nivel: un offset entero invertido respecto de sus vecinos.
 **Primer intento fallido, documentado en el código:** corregir el moveout x/c
 y correlacionar cada offset con la mediana. El test de control (inyectar
 inversiones conocidas) lo rechaza: con inversiones en 14/30/44 detectaba
-10/12/16/34/44/46/48. Dos razones — en un medio dispersivo la forma de onda
+10/12/16/34/44/46/48. Dos razones, en un medio dispersivo la forma de onda
 cambia con la distancia, y elegir signos que maximizan coherencia para después
 medir coherencia es **circular** (la métrica mejora siempre).
 
@@ -157,7 +157,7 @@ validación se hizo con métricas independientes:
 **Caveat que hay que declarar:** al corregir, c(12–30 Hz) pasa de 97 a 120 m/s,
 y el 24 % de los puntos queda pegado al límite de aliasing (contra 5 % sin
 corregir). Parte de la mejora de reproducibilidad **es artefacto de
-saturación** contra ese borde — una cresta pegada al límite es perfectamente
+saturación** contra ese borde, una cresta pegada al límite es perfectamente
 reproducible sin significar nada. El 76 % restante no lo es.
 
 ---
@@ -192,7 +192,7 @@ picker       : dp
 
 Defendible para tesis o paper: la corrección de distancias, el criterio de QC,
 el picker DP con validación por bootstrap, `pws_mu1` como imaging, y los dos
-resultados negativos (HRLRT y Kalman) — que son aportes en sí mismos porque
+resultados negativos (HRLRT y Kalman), que son aportes en sí mismos porque
 documentan trampas concretas con evidencia.
 
 ---

@@ -1,11 +1,11 @@
-# PSoC 5LP — AcondicionamientoAnalogico
+# PSoC 5LP: AcondicionamientoAnalogico
 
 Firmware unificado para los nodos **GEO** (geófono) y **HAMMER** (martillo). El tipo
 de hardware se selecciona automáticamente en tiempo de compilación según los
 componentes del TopDesign (`PGAgain` → GEO, `PGA` → HAMMER). No hay que tocar
 `main.c` al cambiar entre proyectos.
 
-> **Estado al 2026-09-16 — partes de este README describen la placa y el
+> **Estado al 2026-09-16, partes de este README describen la placa y el
 > firmware anteriores.** Lo que cambió y dónde está documentado:
 >
 > | tema | antes (abajo) | ahora |
@@ -16,8 +16,8 @@ componentes del TopDesign (`PGAgain` → GEO, `PGA` → HAMMER). No hay que toca
 > | Calibración | PI por etapa al pedido (`0xB5`) | aprendizaje lento IDAC0/IDAC1 autorizado (`ctl learn`) + **PI permanente** IDAC2/IDAC3 fuera de captura: `CONTROL_UNIFICADO.md` |
 > | Configuración | constantes y `calibration_tables_*` | 45 parámetros en ejecución, EEPROM propia con dos imágenes alternadas y CRC (`control_config.h/.c`, `control_runtime.inc`); comandos `0xD0..0xD7`, telemetría `[0xAB][0xC6]` clave/valor |
 > | Muestreo | 1020 Hz | ADC nativo **2604 Hz**, decimación configurable |
-> | Metadatos de captura | — | snapshot de control (`CT`, 320 bytes) en el bloque SD y en la telemetría con `capture=1` |
-> | Pruebas | — | `../tests/control_test.c` (host, planta simulada) |
+> | Metadatos de captura |, | snapshot de control (`CT`, 320 bytes) en el bloque SD y en la telemetría con `capture=1` |
+> | Pruebas |, | `../tests/control_test.c` (host, planta simulada) |
 
 ## Rol en la cadena
 
@@ -98,9 +98,9 @@ El PSoC usa tres canales DMA y un registro de control `Reg_Select` para enrutar:
 - **Calibración**: usa `FIR_calibration.h` en el Filter para leer DC limpio; restaura `FIR_adquisicion.h` al terminar.
 
 Los coeficientes FIR se definen en:
-- `FIR_adquisicion.h` / `FIR_adquisicion.c` — captura normal
-- `FIR_calibration.h` / `FIR_calibration.c` — calibración PI
-- `filter_coeffs.h` — `FILTER_FIR_NTAPS` (fuente única de verdad)
+- `FIR_adquisicion.h` / `FIR_adquisicion.c`, captura normal
+- `FIR_calibration.h` / `FIR_calibration.c`, calibración PI
+- `filter_coeffs.h`, `FILTER_FIR_NTAPS` (fuente única de verdad)
 
 ## Calibración PI
 

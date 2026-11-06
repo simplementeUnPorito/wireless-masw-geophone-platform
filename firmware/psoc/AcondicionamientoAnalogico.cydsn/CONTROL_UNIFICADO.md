@@ -203,7 +203,7 @@ Síntoma: en `muestra_20260918_091907` la señal sube, se queda ~1,5 s en
 Lecturas:
 
 1. La meseta **no es señal**: el ruido se derrumba 100× (±0,1 mV contra ±15 mV).
-   Es el criterio que ya habíamos fijado — una etapa enganchada está quieta.
+   Es el criterio que ya habíamos fijado, una etapa enganchada está quieta.
 2. La meseta es exactamente el valor en el que queda clavada la propia medición
    de LPo del lazo (+111,7 mV), o sea que la captura y el lazo ven lo mismo por
    el mismo ADC. LPo queda estacionado apenas por encima de su techo de validez
@@ -217,7 +217,7 @@ Lecturas:
    empezó antes de apretar START.
 
 Pendiente (no medido todavía): **qué patea a LPo por encima del techo**. Un solo
-dato apunta a la propia secuencia de captura — antes de un `rawcap 26` LPo estaba
+dato apunta a la propia secuencia de captura, antes de un `rawcap 26` LPo estaba
 en −20 mV y justo después en +112 mV. Falta repetirlo con telemetría a los dos
 lados del ARM para poder afirmarlo.
 
@@ -254,7 +254,7 @@ sano. Hay que mirar dónde quedó parado el actuador, no solo la salida. La sali
 estaba perfecta mientras el vernier agonizaba contra su tope.
 
 Nota de método: `FIR_adquisition.h` tenía coeficientes nuevos pegados sin las
-barras de continuación del macro y con una llave de más — el proyecto **no
+barras de continuación del macro y con una llave de más, el proyecto **no
 compilaba** por eso, no por el control. Se repararon conservando los 128 taps
 nuevos (verificado: 0..127 en orden).
 
@@ -389,7 +389,7 @@ grueso rápido (cruzaba al riel opuesto) y con el grueso lento (no se movía
 nunca).
 
 El offset lo crea el PGA, que está **aguas arriba del sumador**, así que el
-actuador que corresponde es el par lento IDAC0/IDAC1 — o sea el aprendizaje.
+actuador que corresponde es el par lento IDAC0/IDAC1, o sea el aprendizaje.
 Hasta hoy un cambio de ganancia invalidaba la calibración
 (`g_last_calibration_ok = 0`) pero **no volvía a aprender nunca**.
 
@@ -426,7 +426,7 @@ corriendo al cierre de la medición.
 
 **Trampa en la que volví a caer** (ya estaba anotada y la repetí): a los 150 s,
 con un código puesto, SUMo no se había movido "ni el ruido" y estuve por concluir
-que a x8 no había autoridad. Era falso por dos motivos a la vez — el paso era de
+que a x8 no había autoridad. Era falso por dos motivos a la vez, el paso era de
 un código, o sea movimiento por debajo del ruido, **y** la cola lenta de 44 s no
 había llegado. La autoridad existe y es de varios mV por código. Con esta planta,
 cualquier afirmación de "no responde" hay que hacerla con un paso grande y
@@ -436,7 +436,7 @@ después de 2τ, nunca antes.
 
 Medido a PGA x24 con traza de los cuatro IDAC: **SUMo solo toma dos valores,
 +108 mV o −257 mV, nunca nada en el medio.** Las transiciones lo explican: pasar
-de `I0/I1 = 9/7` a `10/7` —un solo código de IDAC0— tira SUMo de +107 a −257.
+de `I0/I1 = 9/7` a `10/7`, un solo código de IDAC0, tira SUMo de +107 a −257.
 
 | magnitud | valor |
 |---|---|
@@ -475,9 +475,9 @@ se moviera un solo código, con SUMo fuera de ventana y LPo contra el riel. La
 cadena: el aprendizaje aborta → SUMo queda inválido → la guardia de SUMo hace
 `return` antes del rescate de LPo → ya nada puede moverse nunca más.
 
-Dos arreglos: (a) la bisección que "no se mueve" ya no aborta —pasaba cuando el
+Dos arreglos: (a) la bisección que "no se mueve" ya no aborta, pasaba cuando el
 cambio de signo lo producía la COLA y no un paso nuevo, así que los dos rieles
-quedaban anotados con los mismos códigos—, y (b) una vigilancia: si SUMo lleva
+quedaban anotados con los mismos códigos, , y (b) una vigilancia: si SUMo lleva
 `CTL_SUM_MUERTO_MS` (2 min) fuera de ventana, el nodo vuelve a aprender solo. Un
 nodo que se muere callado en el campo es peor que uno lento.
 
@@ -517,19 +517,19 @@ la vigilancia de SUMo no se entera nunca.
 
 Arreglo: una vigilancia **propia de LPo** (`CTL_LP_MUERTO_MS`, 90 s). Si LPo
 lleva ese tiempo fuera de ventana **y** IDAC3 ya está pasado de `CP_FINE_MID`
-—o sea que el lazo rápido agotó lo suyo y no es un rescate en curso—, el nodo
+, o sea que el lazo rápido agotó lo suyo y no es un rescate en curso, , el nodo
 vuelve a aprender, que es lo único que mueve el par lento.
 
 ## La tabla de puntos por ganancia ahora sobrevive al reset (2026-09-19)
 
 `ctl_punto[]` vivía sólo en RAM. Cada reset obligaba a re-aprender desde cero
-todos los pares menos el último —el único que guarda el perfil—, y ese
+todos los pares menos el último, el único que guarda el perfil, , y ese
 re-aprendizaje **es** lo que hacía lento el arranque: minutos a PGA alto.
 
 Ahora se persiste en un área propia de la EEPROM, **filas 48..52 (bytes
 768..847)**, separada de los dos slots del perfil (filas 16..47) y con su propio
 CRC. Sin doble buffer a propósito: si la imagen no valida se arranca con la
-tabla vacía, que es exactamente el comportamiento anterior — perder la tabla
+tabla vacía, que es exactamente el comportamiento anterior, perder la tabla
 cuesta tiempo, nunca corrección.
 
 | campo | bytes |
@@ -563,8 +563,8 @@ en "esperar un τ", justo la espera corta que se quería evitar.
 
 Con los cuatro códigos quietos, SUMo seguía moviéndose **46 mV en 32 s** (~1,4
 mV/s): cada paso del aprendizaje salía calculado sobre una foto en pleno
-transitorio. Ahora el criterio es una **tasa** —menos de `CP_STABLE_UV` en
-`CTL_LEARN_QUIETO_MS` (15 s)— y la ventana se reinicia en cada cambio de fase.
+transitorio. Ahora el criterio es una **tasa**, menos de `CP_STABLE_UV` en
+`CTL_LEARN_QUIETO_MS` (15 s), y la ventana se reinicia en cada cambio de fase.
 
 ### 2. El objetivo de SUMo no centra LPo
 
@@ -587,7 +587,7 @@ anterior) y el nodo queda afuera para siempre.
 Arreglo: el objetivo se **biseca solo**. El aprendizaje anota con qué SUMo quedó
 LPo de cada lado (`ctl_lp_sum_pos` / `ctl_lp_sum_neg`) y apunta al punto medio,
 repitiendo la fase 0. Sólo mira **signos**, como el resto del lazo, así que no
-depende de la ganancia del pasabajos —que cambia con el punto y con la placa—.
+depende de la ganancia del pasabajos, que cambia con el punto y con la placa, .
 Se emite como clave `0x10A` para poder seguirlo desde el banco.
 
 Si el objetivo de fábrica ya deja a LPo adentro, esto **no se activa nunca**: los
@@ -597,7 +597,7 @@ pares que ya andaban no cambian de comportamiento.
 
 Con los dos arreglos anteriores el nodo llegó a pisar un punto bueno y **no lo
 aceptó**: a x50/x1, `I0/I1 = 12/0` dejó SUMo en −13,8 mV y LPo en **+16,5 mV**
-—en banda— y la búsqueda siguió de largo hasta volver al riel.
+, en banda, y la búsqueda siguió de largo hasta volver al riel.
 
 La fase 2 exigía que SEo, BPo y OPA_SUMo se quedaran **quietos** dentro de
 `CP_STABLE_UV` (10 mV) durante `CP_STABLE_MS`. Con la cola de ~44 s del acople de
@@ -607,8 +607,8 @@ PGA x50 eso va multiplicado: la condición no se cumple nunca.
 Ahora la fase 2 exige **lo que el perfil tiene que lograr**, no la quietud de
 unos taps intermedios: todos los taps frescos y válidos, y `|LPo| ≤
 CP_DEADBAND_UV`, sostenido `CP_STABLE_MS`. Si LPo se va al riel después de dos τ
-vuelve a la fase 1 —que es la que decide si corre el objetivo o rehace los
-códigos—, no aborta.
+vuelve a la fase 1, que es la que decide si corre el objetivo o rehace los
+códigos, , no aborta.
 
 Y al **vencer el plazo** el aprendizaje ya no falla si SUMo quedó medible: se
 queda con lo alcanzado. Abortar restaura los códigos viejos, normalmente peores,
@@ -654,8 +654,8 @@ en frío.
 ### La puerta: al lazo rápido se le da su oportunidad primero
 
 Tal como estaba escrita, la bisección se habría activado **también en los pares
-que ya funcionan** —porque LPo casi siempre está fuera de banda en el momento en
-que la fase 1 mira, antes de que el lazo rápido actúe—, y eso es cambiar algo
+que ya funcionan**, porque LPo casi siempre está fuera de banda en el momento en
+que la fase 1 mira, antes de que el lazo rápido actúe, , y eso es cambiar algo
 que anda. Ahora hace falta que la fase 2 haya corrido y haya fracasado: sólo si
 después de 2 τ (riel) o 4 τ (LPo válido pero corrido) LPo sigue fuera de banda se
 declara que el objetivo de SUMo es el que está mal y se lo deja bisecar.
@@ -683,7 +683,7 @@ Primer barrido con x50/x1 ya aprendido: **volvió a fallar**, y el motivo no
 tenía nada que ver con el lazo. Colgada del autosave, la tabla exige además
 `CP_SETTLED_MS` (60 s congelado); el aprendizaje de x50/x1 terminó en banda pero
 con IDAC3 todavía caminando, así que **la tabla nunca se escribió**. Al reiniciar,
-el primer comando de ganancia —pidiendo la **misma** ganancia que ya tenía— no
+el primer comando de ganancia, pidiendo la **misma** ganancia que ya tenía, no
 encontró punto y disparó un aprendizaje entero de cero.
 
 Dos arreglos:
@@ -713,7 +713,7 @@ El rescate de LPo es una bisección con expansión: el paso **duplica** mientras
 signo del error no cambia y se **parte al medio** cuando cambia. Pero las dos
 reglas convivían sin orden: al cruzar partía el paso, y en cuanto el sentido
 coincidía dos veces seguidas lo volvía a duplicar. Con una pendiente empinada
-—donde un solo paso cruza la ventana entera— el ciclo es:
+, donde un solo paso cruza la ventana entera, el ciclo es:
 
 1. paso grande → cruza de un riel al otro,
 2. cambio de signo → parte el paso al medio,
@@ -726,12 +726,12 @@ se parte al medio. Es el algoritmo clásico de expandir-hasta-acotar y después
 bisecar; estaba escrito a medias.
 
 Reproducido y arreglado **en host**, sin ocupar la placa: `tests/control_test.c`
-simula una pendiente de 30 mV/código —un paso cruza la ventana— y exige entrar en
+simula una pendiente de 30 mV/código, un paso cruza la ventana, y exige entrar en
 banda con a lo sumo 6 cruces. Antes daba 40 cruces y no entraba nunca.
 
-Además, el bracket ya no se borra sólo porque LPo haya vuelto a ser medible —con
+Además, el bracket ya no se borra sólo porque LPo haya vuelto a ser medible, con
 un paso grande LPo pasa por "válido" un instante al cruzar, y borrarlo ahí hacía
-que el rescate arrancara de cero en el riel opuesto—. Se borra al entrar en HOLD,
+que el rescate arrancara de cero en el riel opuesto, . Se borra al entrar en HOLD,
 que es cuando la búsqueda de verdad terminó.
 
 ## La guardia de SUMo dejaba al vernier sin correr (2026-09-19)
@@ -749,8 +749,8 @@ x50/x1, con el nodo en `RUNNING`:
 **LPo estuvo 200 s contra el riel moviéndose un código de IDAC2 cada ~24 s
 mientras IDAC3 no se movió ni una sola vez.** La guardia de SUMo hacía `return`
 incondicional, así que con SUMo fuera de banda el rescate de LPo no llegaba a
-ejecutarse nunca. Y el rescate de LPo **no mira SUMo para nada** —IDAC3 está
-aguas abajo—, así que no había ninguna razón para bloquearlo.
+ejecutarse nunca. Y el rescate de LPo **no mira SUMo para nada**, IDAC3 está
+aguas abajo, , así que no había ninguna razón para bloquearlo.
 
 Arreglo: la guardia mueve el grueso como antes, pero si LPo está contra un riel
 deja correr la bisección del vernier antes de salir.
@@ -762,7 +762,7 @@ martillo pesado, y no debería hacer falta llegar ahí.)
 ## El aprendizaje descartaba puntos usables por seis milivoltios
 
 En esa misma corrida, a los 530 s el aprendizaje tenía **SUMo −20,0 mV y LPo
-+51,0 mV** —dentro de la ventana de ±97,7 con holgura— y lo descartó para seguir
++51,0 mV**, dentro de la ventana de ±97,7 con holgura, y lo descartó para seguir
 buscando, porque la fase 2 exigía `|LPo| ≤ CP_DEADBAND_UV` (45 mV). Terminó
 volviendo al riel.
 
@@ -786,13 +786,13 @@ Con el vernier ya corriendo durante la guardia, la traza mostró lo que faltaba:
 | 102 | +97,8 | −265,2 | −13 | **+255** |
 | 182 | +98,7 | −265,3 | −15 | **+255** |
 
-IDAC3 recorrió 270 códigos —todo su rango— **y LPo no se movió del riel**. No es
+IDAC3 recorrió 270 códigos, todo su rango, **y LPo no se movió del riel**. No es
 un problema del vernier: con **SUMo plantado en +100 mV** y la ganancia del
 pasabajos de ~−6,6, LPo queda a cientos de milivoltios del objetivo. Ninguna
 autoridad aguas abajo alcanza.
 
 ¿Por qué quedó SUMo ahí? Porque el punto restaurado de la tabla tenía el **par
-lento en 0/0** —lo había dejado ahí un rescate, no un aprendizaje— y al volver a
+lento en 0/0**, lo había dejado ahí un rescate, no un aprendizaje, y al volver a
 x50/x1 desde x24/x4 ese par de códigos aterrizó fuera de ventana. Es
 [el estado depende del camino] otra vez: los cuatro códigos no definen el punto
 de trabajo, por el acople de 680 µF y su absorción dieléctrica.
@@ -817,7 +817,7 @@ Es seguro en las dos puntas del rango de PGAout, y no por casualidad:
 
 - a **PGAout x24** un código de IDAC2 mueve LPo la ventana entera, así que el
   signo se da vuelta en el primer paso, `rescue_bracket` se prende y la
-  expansión se corta sola en uno — el comportamiento de siempre;
+  expansión se corta sola en uno, el comportamiento de siempre;
 - a **PGAout x1** un código mueve ~6 mV y la expansión es justamente lo que
   hace falta.
 
@@ -841,7 +841,7 @@ verdad pasó. El cociente corrige un factor acumulado (`ctl_slow_gain_x1000`,
 No se aprende de un paso cuyo signo no coincide con el predicho, ni de uno que
 midió contra un riel: ahí el número no significa nada. El factor es propiedad
 del punto de ganancia, así que se reinicia al cambiar de ganancia y no en cada
-aprendizaje — el segundo aprendizaje en la misma ganancia empieza ya sabiendo.
+aprendizaje, el segundo aprendizaje en la misma ganancia empieza ya sabiendo.
 
 ## El atajo: si ya está donde tiene que estar, terminó
 
@@ -860,7 +860,7 @@ instantes concretos**, y el punto bueno caía en mitad de una espera de fase.
 Arreglo: una comprobación al principio de `ctl_learning()`, antes de toda la
 máquina de fases. Si los cinco taps están frescos y válidos, SUMo es medible y
 `|LPo| ≤ CP_SETTLED_BAND_UV` sostenido `CP_STABLE_MS`, se guarda el perfil, se
-fija el punto en la tabla y se pasa a `RUNNING` — en la fase que sea y como sea
+fija el punto en la tabla y se pasa a `RUNNING`, en la fase que sea y como sea
 que se haya llegado. Razón `0x11` en la clave `0x108`.
 
 Una máquina de estados que persigue un objetivo tiene que poder **reconocer que
@@ -944,7 +944,7 @@ seis entraron en banda**, en una sola visita cada una:
 | x32/x4 | 128 | 95 s | +50,8 mV | aceptable |
 | x32/x24 | 768 | 295 s | +91,7 mV | **marginal** |
 
-**x16/x24 da ganancia 384 en 10 s con LPo a 13 mV del centro** — cuatro veces la
+**x16/x24 da ganancia 384 en 10 s con LPo a 13 mV del centro**, cuatro veces la
 que este documento venía llamando el techo, y más rápido que varios de los pares
 "seguros".
 
@@ -959,7 +959,7 @@ se corrió 4×. La lección vale para el resto del proyecto: *si un barrido term
 en su borde, verificar de quién es el borde.*
 
 Pendiente: estas son visitas únicas. Los tres mejores se revalidan con dos
-vueltas antes de darlos por buenos — una corrida es una corrida.
+vueltas antes de darlos por buenos, una corrida es una corrida.
 
 ---
 
@@ -981,7 +981,7 @@ un comando que nunca se había enviado. O sea que **`pgaout N` por consola USB n
 cambió nunca la ganancia de PGAout**: cambiaba la referencia del VDAC.
 
 La ruta web / ESP-NOW (`main.cpp` ~2923) siempre estuvo bien. El bug era sólo de
-la consola USB — que es exactamente la que usa el banco `lab/banco_pi.py`.
+la consola USB, que es exactamente la que usa el banco `lab/banco_pi.py`.
 
 ### Cómo apareció
 
@@ -1019,6 +1019,6 @@ Lo que hay que rehacer es **la medición de los pares**, con el bug arreglado.
 Es la tercera vez en este proyecto: *reproducibilidad no es validez*. El banco
 daba resultados consistentes y ordenados durante horas, y estaba midiendo una
 variable que no se movía. Lo que lo delató no fue una inconsistencia sino un
-número **demasiado bueno** — ganancia 1152 con LPo centrado. Cuando un resultado
+número **demasiado bueno**, ganancia 1152 con LPo centrado. Cuando un resultado
 es mejor de lo que la física permite, el error está en el instrumento.
 

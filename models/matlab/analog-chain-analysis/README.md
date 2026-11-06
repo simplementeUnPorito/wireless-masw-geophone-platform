@@ -36,7 +36,7 @@ Para dejar margen a las dinámicas observadas que no están en las funciones nom
 
 Para comprobar si una campaña mezcló posiciones distintas del cursor se puede ejecutar `verificar_calibracion_potenciometro(results)`. El auxiliar ajusta el valor usando BP/PGA y CH3/PGA de cada captura individual, guarda `calibracion_pot_por_captura.csv` y dibuja el residuo frente a todo el recorrido. Sólo etiqueta una estimación como confiable si tiene al menos ocho puntos y un residuo complejo relativo no mayor que 0.35; las demás deben confirmarse con multímetro.
 
-El slew rate de 4.3 V/us —y la referencia mínima de datasheet de 3 V/us— se trata como límite no lineal de amplitud senoidal, no como un polo de una TF lineal. `preprocesamiento.csv` registra un margen conservador por canal y `limite_slew_rate.csv` tabula la amplitud máxima frente a frecuencia. El ruido típico de entrada de 45 nV/sqrt(Hz) y el offset máximo de 3 mV se documentan, pero no se agrega ruido sintético a los datos medidos.
+El slew rate de 4.3 V/us, y la referencia mínima de datasheet de 3 V/us, se trata como límite no lineal de amplitud senoidal, no como un polo de una TF lineal. `preprocesamiento.csv` registra un margen conservador por canal y `limite_slew_rate.csv` tabula la amplitud máxima frente a frecuencia. El ruido típico de entrada de 45 nV/sqrt(Hz) y el offset máximo de 3 mV se documentan, pero no se agrega ruido sintético a los datos medidos.
 
 La búsqueda fina de la fundamental de red sólo se habilita cuando el registro contiene al menos 50 ciclos de 50 Hz. En registros más cortos se usa 50 Hz nominal para no confundir resolución insuficiente con un desplazamiento real de la red.
 

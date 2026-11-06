@@ -19,7 +19,7 @@ mismo HEX que ya estaba en el chip):
 
 Lo que rompía era `-AllRows` (las 1024 filas), no la falta de PSoC Creator.
 
-**Hipótesis descartada — NV latches.** Se sospechaba que al script le faltaba
+**Hipótesis descartada, NV latches.** Se sospechaba que al script le faltaba
 escribir las NVL. No es eso:
 
 - `PSoC3_EraseAll` no borra las NVL, así que las que dejó Creator siguen ahí;
@@ -81,7 +81,7 @@ PSoC I2C maestro -> ESP SDA GPIO21 / SCL GPIO22, dirección 0x42
 > No copiar el ejemplo histórico que calcula `lastRow`: se conserva sólo para
 > entender builds antiguos y no es un procedimiento válido de programación.
 
-## Migración `cambios-hardware` (2026-08-03) — placa nueva
+## Migración `cambios-hardware` (2026-08-03): placa nueva
 
 Esta migración se desarrolló en `cambios-hardware` y se integró a `main` tras
 la puesta en marcha digital del 2026-09-01.
@@ -107,7 +107,7 @@ observaron niveles bajo y alto y los flags de error quedaron en cero.
 - Flash: **41982 bytes** -> filas a programar: **0..163**
   (`ceil(41982/256) - 1 = 163`)
 - SRAM: 49352 bytes
-- KitProg observado: `KitProg (CMSIS-DAP/236111)` — **siempre correr `GetPorts` antes de programar** porque el nombre puede variar.
+- KitProg observado: `KitProg (CMSIS-DAP/236111)`, **siempre correr `GetPorts` antes de programar** porque el nombre puede variar.
 
 ### ADC: 4 configs de rango expuestas (antes eran 2)
 
@@ -135,7 +135,7 @@ en `psoc_adc_set_config`):
   1/2, ahora 1..4. Se agregó el comando USB de banco de pruebas `range N`
   (ver más abajo) para seleccionar la config sin pasar por el maestro.
 - Web (`master/data/js/config.js`): `ADC_CONFIGS` tiene las 4 entradas
-  (el dropdown de la UI ya era genérico — itera el array, no hacía falta
+  (el dropdown de la UI ya era genérico, itera el array, no hacía falta
   tocar `slave_panel.js`). Se corrigió además un clamp viejo en `app.js`
   (`loadSlavePanelState`) que limitaba el valor restaurado de
   `localStorage` a `[1,2]`.
@@ -230,13 +230,13 @@ ClosePort → 0 OK
 
 Ultimo programado validado:
 
-- Build: 2026-07-07 12:37:50, `Build Succeeded` (4 configs de ADC — ver
+- Build: 2026-07-07 12:37:50, `Build Succeeded` (4 configs de ADC, ver
   seccion de arriba).
 - Flash/SRAM: 41982 / 49352 bytes.
 - Filas: `0..163`, ECC option `0x01`.
 - Log: `%TEMP%psoc_program_acondicionamiento_<timestamp>.log`.
 - Programado y verificado con hardware real (KitProg CMSIS-DAP/236111,
-  todas las filas `0 OK`) — capturas confirmadas en las 4 configs de ADC
+  todas las filas `0 OK`), capturas confirmadas en las 4 configs de ADC
   vía ESP esclavo `COM12` (ver "Prueba rápida por ESP USB").
 
 Build previo (referencia historica):
@@ -304,7 +304,7 @@ clear
 Pruebas adicionales del mismo firmware: `blink` no bloqueo pings; `cal` no
 colgo el sistema y una captura posterior `cap 1` volvio a completar.
 
-### Comando `range N` — banco de pruebas para las 4 configs de ADC (2026-07-07)
+### Comando `range N`: banco de pruebas para las 4 configs de ADC (2026-07-07)
 
 Firmware de esclavo compilado con flags de banco de pruebas (no son las de
 `platformio.ini` por defecto, que traen todo apagado para campo):
@@ -316,7 +316,7 @@ PLATFORMIO_BUILD_FLAGS="-DSLAVE_USB_CMD_ENABLE=1 -DSLAVE_LAB_TOOLS_ENABLE=1 -DSL
 ```
 
 Se agregó el comando USB `range N` (1..4) que llama directo a
-`psoc.setAdcConfig(N)` sin pasar por el maestro/ESP-NOW — útil para probar
+`psoc.setAdcConfig(N)` sin pasar por el maestro/ESP-NOW, útil para probar
 el ADC standalone. Secuencia por config:
 
 ```text
@@ -333,7 +333,7 @@ clear
 **Importante**: el PSoC corre auto-calibración al boot/reset de config
 (`PSOC_AUTO_CAL_ON_READY=1`). Si se manda `cap` mientras hay `[CAL] busy`/
 `[CAL] pi stage=...` en el log, la captura queda colgada en
-`START_SYNC_STALL` y el estado no vuelve a IDLE solo con `clear` — hace
+`START_SYNC_STALL` y el estado no vuelve a IDLE solo con `clear`, hace
 falta `stop` explícito. Esperar a `[CAL] done ok=1` (o unos ~8 s tras el
 boot) antes de capturar evita el problema; no es un bug de las configs
 nuevas, pasa igual con las viejas si se apura la primera captura.

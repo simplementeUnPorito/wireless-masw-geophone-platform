@@ -1,4 +1,4 @@
-# MASW — proyectos afines y qué conviene ensamblar acá
+# MASW: proyectos afines y qué conviene ensamblar acá
 
 Relevamiento (2026-07-08) de herramientas open-source de ondas superficiales para
 ver qué se puede "enchufar" al flujo de `field_review_app.py` (picking multi-modo
@@ -7,19 +7,19 @@ relación valor / esfuerzo. El diseño de `masw_backends` (registro de backends
 in-proc + exportadores) está pensado justamente para sumar estos sin tocar la UI.
 
 ## Ya integrado
-- **disba** (forward, Numba) + **evodcinv** (inversión evolutiva multi-modo) —
+- **disba** (forward, Numba) + **evodcinv** (inversión evolutiva multi-modo), 
   motores `evodcinv` y `disba_mc`.
-- **maswavespy** (port numpy, `masw_inversion.py`) — motor `maswavespy` (1 modo; el
+- **maswavespy** (port numpy, `masw_inversion.py`), motor `maswavespy` (1 modo; el
   paquete real necesita compilar Cython). Su `combination.CombineDCs` (numpy) se usa
   para exportar/combinar.
-- **swprepost** (Vantassel) — export a **Dinver `.target` real** (XML gzip) por modo,
+- **swprepost** (Vantassel), export a **Dinver `.target` real** (XML gzip) por modo,
   reemplazando el texto hecho a mano. `pip install swprepost`.
-- **ADsurf** (github.com/liufeng2317/ADsurf) — inversión multimodal por
+- **ADsurf** (github.com/liufeng2317/ADsurf), inversión multimodal por
   diferenciación automática (PyTorch/Adam, forward propio tipo disba). Vendorizado
   como submodulo git en `third-party/ADsurf` (no está en PyPI); wrapper in-proc en
   `masw_adsurf.py`. Motor `adsurf`, usa TODAS las curvas de modo (deben ser
   consecutivas 0..N). Requiere `pip install torch tqdm pandas seaborn` (CPU alcanza).
-- **Geopsy/Dinver** (geopsy.org) — motor `geopsy` sigue siendo "export/lanzar" (es
+- **Geopsy/Dinver** (geopsy.org), motor `geopsy` sigue siendo "export/lanzar" (es
   una app de escritorio C++/Qt, no una librería Python), pero ahora el paquete
   portable win64 se vendoriza automáticamente: `masw_backends.ensure_geopsy()`
   descarga y extrae el zip oficial (`geopsypack-win64-*.zip`, sin instalador) en
@@ -29,7 +29,7 @@ in-proc + exportadores) está pensado justamente para sumar estos sin tocar la U
 
 ## Recomendado sumar (alto valor)
 
-### 1. BayHunter — inversión bayesiana transdimensional (McMC)  ★ tesis
+### 1. BayHunter: inversión bayesiana transdimensional (McMC)  ★ tesis
 Repo: https://github.com/jenndrei/BayHunter  ·  forward: SURF96 (CPS) vía `pysurf96`.
 Qué aporta que hoy no tenemos: **cuantificación de incertidumbre** (posterior de
 Vs-profundidad), el **número de capas como incógnita** (no hay que fijarlo), y
@@ -40,7 +40,7 @@ Enchufe: nuevo backend `bayhunter` en `masw_backends` que reciba `curves_by_mode
 normalizado, habría que agregarle bandas. Esfuerzo: medio (pysurf96 puede requerir
 gfortran en Windows; si no compila, queda como export/receta).
 
-### 2. swprocess — procesamiento MASW en Python con incertidumbre de la curva
+### 2. swprocess: procesamiento MASW en Python con incertidumbre de la curva
 Repo: https://github.com/jpvantassel/swprocess  ·  pip.
 Hace la imagen de dispersión (FK, phase-shift, slant-stack) sobre varias ventanas y
 saca **media ± std de la curva** (workflow SWprocess/SWinvert). Dos usos:
@@ -50,7 +50,7 @@ y a BayHunter → inversiones con pesos reales en vez de rmse plano.
 Enchufe: motor/analizador opcional que consuma el gather (mismo `matrix, distances,
 common_time`) y devuelva `(freq, c, cstd)` por modo. Esfuerzo: medio.
 
-### 3. obspy — I/O sísmico (SEG-Y / SU) y filtrado robusto
+### 3. obspy: I/O sísmico (SEG-Y / SU) y filtrado robusto
 Repo: https://github.com/obspy/obspy  ·  pip.
 Exportar el **gather crudo** a SEG-Y/SU deja que Geopsy (u otras) hagan su propio
 picking de dispersión sobre las trazas, no solo importar nuestra curva. También da
@@ -61,7 +61,7 @@ crudo, no la curva.
 ## Opcionales / nicho
 - **pysurf96** (surf96/CPS forward): cross-check del forward de disba (¿coinciden las
   curvas teóricas?). Bajo-medio. Base de BayHunter, así que entra con (1).
-- **DisbaTomo**: tomografía 2D/3D de Vs con disba — otro caso de uso (perfil lateral),
+- **DisbaTomo**: tomografía 2D/3D de Vs con disba, otro caso de uso (perfil lateral),
   no 1-D. Fuera de alcance por ahora.
 - **CC-FJpy** (frequency-Bessel): extracción de modos superiores de ruido ambiental.
   Útil si algún día se usa ruido pasivo en vez de martillo. Fuera de alcance.

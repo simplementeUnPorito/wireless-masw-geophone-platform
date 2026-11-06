@@ -104,7 +104,7 @@ Creator mantiene entradas históricas duplicadas para `PGAo`, `LPm`, `LPo` y
 
 ## Red externa
 
-Valores del dibujo del TopDesign —que es la placa que existe— contrastados
+Valores del dibujo del TopDesign, que es la placa que existe, contrastados
 con el BOM de la portadora (`bom/bom.json`). Coinciden salvo donde se indica.
 
 | Bloque | Elementos |

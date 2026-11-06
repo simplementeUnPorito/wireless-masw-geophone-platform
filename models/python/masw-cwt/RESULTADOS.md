@@ -1,4 +1,4 @@
-# CWT-Morlet vs FFT/Park — prueba exploratoria sobre Canchita
+# CWT-Morlet vs FFT/Park: prueba exploratoria sobre Canchita
 
 Prueba **offline**, solo para ver si conviene. **No se toco una sola linea de
 `geophone_scope/`**: todo vive en `tmp/cwt_exp/`. La ruta FFT/Park de la app
@@ -90,7 +90,7 @@ fs 2929 Hz; aca es 10 a 50 m a 1020 Hz. No se uso como criterio.
 
 ## Archivos
 
-- `sanity_synthetic.py` — Tests 2 y 3 (120 m/s).
-- `compare_canchita.py` — comparacion principal.
-- `figura_final.py` — figura de 3 paneles desde `resultados.npz`.
+- `sanity_synthetic.py`, Tests 2 y 3 (120 m/s).
+- `compare_canchita.py`, comparacion principal.
+- `figura_final.py`, figura de 3 paneles desde `resultados.npz`.
 - `comparacion_final.png`, `fft_vs_cwt_canchita.png`, `resultados.npz`, `log.txt`.

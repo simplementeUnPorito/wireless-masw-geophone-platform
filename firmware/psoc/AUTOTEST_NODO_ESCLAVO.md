@@ -241,7 +241,7 @@ El perfil se guarda en la NVS del ESP32 y sobrevive al reflasheo. Se declara una
 
 Los criterios de esta sección son los que aplica `main_selftest.cpp`. La columna de falla física indica qué problema de placa sugiere el resultado; cuando el test también puede fallar por firmware o no localiza un componente, se lo dice explícitamente.
 
-### Grupo A — ESP32 solo
+### Grupo A: ESP32 solo
 
 | Código | Qué prueba | Criterio implementado | Qué falla física implica un `FAIL` |
 |---|---|---|---|
@@ -252,7 +252,7 @@ Los criterios de esta sección son los que aplica `main_selftest.cpp`. La column
 | A5 | Visibilidad por radio del punto de acceso `GeoNetwork`. | Siempre `INFO`: informa canal y potencia recibida si lo encuentra, o cantidad de redes y ausencia del maestro. | No produce `FAIL`; que el maestro esté apagado no es falla de esta placa. |
 | A6 | GPIO25, antigua recepción UART. | Siempre `SKIP`. | Ninguna: está sin conectar por diseño. |
 
-### Grupo B — enlace ESP32 ↔ PSoC
+### Grupo B: enlace ESP32 ↔ PSoC
 
 | Código | Qué prueba | Criterio implementado | Qué falla física implica un `FAIL` |
 |---|---|---|---|
@@ -272,7 +272,7 @@ La medición eléctrica de B0, B0b, B0c y B0d tiene que ejecutarse en `setup()` 
 
 La frecuencia del esclavo I2C del ESP32 tampoco puede quedar en cero. El *core* reemplaza cero por 100 kHz y configura el filtro de *glitch* y los umbrales de FIFO para esa velocidad. El maestro PSoC trabaja a 1 MHz: su `I2C.h` define `I2C_DATA_RATE` como `1000` kbit/s. `PSOC_I2C_FREQ_HZ` queda por eso en `1000000UL`; maestro y esclavo tienen que coincidir o el ESP32 puede medir flancos en SCL sin que `onReceive` reciba un solo byte.
 
-### Grupo C — infraestructura del PSoC
+### Grupo C: infraestructura del PSoC
 
 | Código | Qué prueba | Criterio implementado | Qué falla física implica un `FAIL` |
 |---|---|---|---|
@@ -286,7 +286,7 @@ La frecuencia del esclavo I2C del ESP32 tampoco puede quedar en cero. El *core* 
 
 C5 no usa la rampa de depuración. En `superMaquina`, la rampa (`CE_CFG_SRC_DEBUG`) y el filtro (`CE_CFG_SRC_FILTER`) son fuentes distintas; seleccionar la rampa y el flujo FIR a la vez no hace pasar la rampa por el DFB.
 
-### Grupo D — cadena analógica
+### Grupo D: cadena analógica
 
 | Código | Qué prueba | Criterio implementado | Qué falla física implica un `FAIL` |
 |---|---|---|---|

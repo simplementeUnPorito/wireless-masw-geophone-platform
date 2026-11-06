@@ -1,4 +1,4 @@
-# Mejor imagen y curva de dispersion obtenible con lo medido — Canchita
+# Mejor imagen y curva de dispersion obtenible con lo medido: Canchita
 
 Trabajo **offline**, en `tmp/cwt_exp/`. **No se modifico nada de `geophone_scope/`**,
 asi que la app sigue comportandose igual.
@@ -71,7 +71,7 @@ arriba habria que reducir el espaciado, no aumentar la apertura ni sumar golpes.
 ## 5. Decisiones tomadas y por que
 
 - **Ventana de 2,15 s** en vez de 9,26 s: es el solapamiento comun entre las dos
-  campanas. Ademas la imagen FFT mejora mucho — el registro largo solo agrega
+  campanas. Ademas la imagen FFT mejora mucho, el registro largo solo agrega
   ruido tardio.
 - **Piso de velocidad 47 m/s**: a velocidad baja el moveout de la apertura de
   40 m se come mas del 40 % del registro y el score se calcula con pocas

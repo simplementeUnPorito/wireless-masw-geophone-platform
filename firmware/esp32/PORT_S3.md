@@ -1,4 +1,4 @@
-# Port S3 — estado vigente
+# Port S3: estado vigente
 
 La migración terminó en una arquitectura exclusiva `masterS3 + slaveS3`. Los
 proyectos retirados pueden consultarse en el tag `legacy-esp32-pre-s3`; no forman

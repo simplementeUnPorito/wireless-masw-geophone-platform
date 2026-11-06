@@ -9,9 +9,9 @@ seria a un supuesto central de nuestra inversión**.
 
 **Convención de atribución.** A lo largo del texto se distingue siempre entre:
 
-- **[INFORME]** — lo que dice el estudio hidrogeológico, con página.
-- **[NUESTRO]** — lo que dice el benchmark MASW, con archivo y sección.
-- **[INFERENCIA]** — lo que deduce el autor de este documento y no está escrito
+- **[INFORME]**, lo que dice el estudio hidrogeológico, con página.
+- **[NUESTRO]**, lo que dice el benchmark MASW, con archivo y sección.
+- **[INFERENCIA]**, lo que deduce el autor de este documento y no está escrito
   en ninguno de los dos.
 
 ---
@@ -31,7 +31,7 @@ seria a un supuesto central de nuestra inversión**.
 | Objetivo | Ubicar un pozo de agua | Caracterizar rigidez del suelo somero |
 | Software de inversión | IPI2win v3.0, MSU [INFORME, p. 24] | `disba` + evolución diferencial, monotonía impuesta |
 
-### 0.2 Distancia entre los dos sitios — el dato que condiciona todo lo demás
+### 0.2 Distancia entre los dos sitios: el dato que condiciona todo lo demás
 
 **Esto hay que declararlo antes que nada: no son el mismo punto.**
 
@@ -40,7 +40,7 @@ seria a un supuesto central de nuestra inversión**.
   **"Sector: Cancha de Fútbol"** / "Cancha de Futbol de la UC".
 - **[Enunciado de la tarea]** Nuestro sitio "Canchita" está en el plus code
   **M9F6+Q95, Asunción**.
-- **[INFERENCIA — cálculo propio]** Decodificando el plus code (OLC, recuperado
+- **[INFERENCIA, cálculo propio]** Decodificando el plus code (OLC, recuperado
   contra referencia en Asunción) da **−25,325612 ; −57,639016**. Invirtiendo la
   proyección UTM 21S WGS84 de los SEV se obtiene:
 
@@ -53,7 +53,7 @@ seria a un supuesto central de nuestra inversión**.
 
 **Cadena de procedencia de ese "120 m", explícita porque es frágil:** el plus code
 viene del enunciado de la tarea, no del repositorio; **nuestro repositorio no
-tiene coordenadas registradas de la línea sísmica** — el ítem "Fotografiar el
+tiene coordenadas registradas de la línea sísmica**, el ítem "Fotografiar el
 tendido y anotar coordenadas de los extremos" sigue sin tildar en
 `FINAL_MEASUREMENTS.md:959`. La conversión OLC y la inversión UTM son cálculo
 propio de este documento. Corrobora el resultado el hecho, independiente, de que
@@ -98,7 +98,7 @@ errores cuando no lo son.
 
 ### 1.2 Las dos consecuencias que hay que tener presentes
 
-**Consecuencia A — pueden coincidir en las interfaces y no coincidir en nada
+**Consecuencia A, pueden coincidir en las interfaces y no coincidir en nada
 más.** Un cambio de litología (arena → arena arcillosa) cambia las dos
 magnitudes y produce una interfaz en los dos métodos, aproximadamente a la
 misma profundidad. En cambio, un cambio *solo de compactación* dentro de la
@@ -107,7 +107,7 @@ forma directa y también puede mover Vs indirectamente por succión y tensión
 efectiva. Por eso el contraste compara principalmente **profundidades de
 interfaz**, sin tratar ninguna de las dos magnitudes como traducción de la otra.
 
-**Consecuencia B — "resistivo" no es sinónimo de "duro".** El informe describe la
+**Consecuencia B, "resistivo" no es sinónimo de "duro".** El informe describe la
 capa superficial como *"seco y muy compactado"* [INFORME, p. 29]. La parte
 "seco" es una lectura legítima de una resistividad alta. La parte "muy
 compactado" **no puede salir de un SEV**: el método no mide compactación. Es una
@@ -121,7 +121,7 @@ Los dos métodos son **ciegos en el primer metro**, por razones distintas:
 - **[INFERENCIA]** El SEV arranca en AB/2 = 2 m [INFORME, pp. 26–28], así que la
   capa 1 de los tres modelos está apenas restringida por un solo dato. En los
   modelos publicados, el espesor de esa capa vale **exactamente 1,00 m en SEV 01
-  y SEV 02, y 1,02 m en SEV 03** — un patrón que sugiere un valor sembrado por
+  y SEV 02, y 1,02 m en SEV 03**, un patrón que sugiere un valor sembrado por
   el operador más que resuelto por el ajuste.
 - **[NUESTRO]** Nuestro extremo de alta frecuencia está acotado por el aliasing
   espacial: con dx = 2 m la rama fundamental cruza el límite en ≈ 21 Hz
@@ -141,7 +141,7 @@ una restricción de modelo compartida por todas las corridas.
 Extraídos de las tablas de IPI2win que aparecen en las páginas 26, 27 y 28
 (ρ en Ω·m, h = espesor, d = profundidad del techo/base, Alt = cota m.s.n.m.).
 
-### 2.1 SEV 01 — Cancha de Fútbol (≈ 120 m de nuestra línea) — [INFORME, p. 26]
+### 2.1 SEV 01: Cancha de Fútbol (≈ 120 m de nuestra línea), [INFORME, p. 26]
 
 Cota de terreno ≈ 73 m.s.n.m.
 
@@ -154,7 +154,7 @@ Cota de terreno ≈ 73 m.s.n.m.
 | 5 | 24,0 – 71,8 | 47,7 | **126** | *Nivel de interés* (marcado en azul en la sección A-B, p. 30). Rango 54–126 Ω·m = arenisca con buenas condiciones hidrogeológicas (p. 33) |
 | 6 | > 71,8 | ∞ | **6,42** | Rango 4–31 Ω·m: areniscas con matriz arcillosa, bajas posibilidades (p. 29) |
 
-**[INFORME, p. 29]** *"Longitud máxima de suelo es de 24,0 m, en el SEV 01"* — es
+**[INFORME, p. 29]** *"Longitud máxima de suelo es de 24,0 m, en el SEV 01"*, es
 decir, el informe considera "suelo" a todo el paquete 0–24 m, incluidas las
 capas 2 y 4 pese a que sus resistividades (15 y 24,2 Ω·m) caen dentro del rango
 que él mismo asigna a la secuencia basal arcillosa (4–31 Ω·m). **[INFERENCIA]**
@@ -162,7 +162,7 @@ La correspondencia entre los rangos interpretativos de la página 29 y los
 modelos numéricos de las páginas 26–28 **no es unívoca**. Es una interpretación
 cualitativa, no una asignación capa por capa, y conviene no forzarla.
 
-### 2.2 SEV 02 — Lindero Norte, Tte. Cantaluppi (≈ 258 m) — [INFORME, p. 27]
+### 2.2 SEV 02: Lindero Norte, Tte. Cantaluppi (≈ 258 m), [INFORME, p. 27]
 
 Cota ≈ 79 m.s.n.m.
 
@@ -176,7 +176,7 @@ Cota ≈ 79 m.s.n.m.
 **[INFORME, pp. 29, 31]** Es el sondeo con *"notable y leve reducción de
 resistividad eléctrica"* respecto de SEV 01 y SEV 03 en la secuencia intermedia.
 
-### 2.3 SEV 03 — Lindero Norte, pozo de Contables (≈ 340 m) — [INFORME, p. 28]
+### 2.3 SEV 03: Lindero Norte, pozo de Contables (≈ 340 m), [INFORME, p. 28]
 
 Cota ≈ 82 m.s.n.m. Es el sondeo **paramétrico**, es decir, el que se hizo junto a
 un pozo conocido para calibrar la interpretación [INFORME, p. 24].
@@ -188,7 +188,7 @@ un pozo conocido para calibrar la interpretación [INFORME, p. 24].
 | 3 | 8,36 – 64,5 | 56,1 | **54,4** |
 | 4 | > 64,5 | ∞ | 3,64 |
 
-### 2.4 Estratigrafía regional de referencia — [INFORME, pp. 7–9]
+### 2.4 Estratigrafía regional de referencia: [INFORME, pp. 7–9]
 
 | Unidad | Espesor | Descripción [INFORME] |
 |---|---|---|
@@ -216,7 +216,7 @@ Se revisaron las 38 páginas. **No existe en el informe:**
   literalmente en dos lugares: *"el nivel del agua se encuentra en profundidades
   (entre 10 a 30 m)"* [INFORME, pp. 29 y 32]. No hay un número por sondeo, ni
   una capa del modelo etiquetada como nivel freático. La banda azul de la
-  sección A-B (p. 30) está rotulada *"Nivel de Interés"* — es el nivel acuífero
+  sección A-B (p. 30) está rotulada *"Nivel de Interés"*, es el nivel acuífero
   productivo, **no** el nivel freático, y en SEV 01 va de 24 a 71,8 m.
 - **Ningún ensayo geotécnico, SPT, penetrómetro ni densidad.**
 
@@ -239,7 +239,7 @@ nuestra línea**. Es el primer ítem de la sección 8.
 
 **[INFERENCIA]** Las dos primeras son las importantes para nosotros, y en un
 sentido favorable: la magnitud del informe es estacional y la nuestra no lo es.
-La cuarta merece mención — medir un SEV bajo una línea de media tensión es una
+La cuarta merece mención, medir un SEV bajo una línea de media tensión es una
 fuente de ruido conocida, y el informe la anota sin cuantificarla.
 
 ---
@@ -250,7 +250,7 @@ fuente de ruido conocida, y el informe la anota sin cuantificarla.
 es un escalón: **Vs ≈ 78 m/s de 0 a 2,4 m, salto a Vs ≈ 178 m/s de 2,4 m hasta
 el fondo del soporte** [`HALLAZGOS.md` §16.1]. Una sola interfaz resuelta,
 en **2,4 m**. Con 5 capas aparece un gradiente en vez de un escalón, con la mayor
-parte del cambio entre 2 y 4 m — este último detalle proviene del enunciado de
+parte del cambio entre 2 y 4 m, este último detalle proviene del enunciado de
 esta tarea y **no está sostenido por ninguna tabla del repositorio**, así que se
 lo trata como indicación, no como medición.
 
@@ -313,7 +313,7 @@ sedimentos finos de textura cuarzosa, levemente arcillosa y poco húmeda (por
 escasa lluvia)."*
 
 **[NUESTRO]** Vs ≈ 78 m/s de 0 a 2,4 m [`HALLAZGOS.md` §16.1], con el 0,2 % de la
-varianza total del perfil en el tramo 0–2 m [`HALLAZGOS.md` §16.3] — o sea, el
+varianza total del perfil en el tramo 0–2 m [`HALLAZGOS.md` §16.3], o sea, el
 número más estable de todo nuestro perfil.
 
 ### 4.2 Qué permite decir la literatura, y qué no
@@ -391,7 +391,7 @@ ni demuestra invisibilidad física**; significa que este tendido no tiene soport
 suficiente para localizarla. Refracción P y una medición de nivel estático son
 verificaciones mucho más directas.
 
-### 5.3 Cruce con nuestro supuesto basal ν = 0,35 — sí, hay una limitación real
+### 5.3 Cruce con nuestro supuesto basal ν = 0,35: sí, hay una limitación real
 
 **[NUESTRO]** El pipeline basal usa `nu=0.35` y deriva
 `Vp = Vs·√(2(1−ν)/(1−2ν)) = 2,08·Vs`; la densidad sale de Gardner. El valor no
@@ -422,7 +422,7 @@ conclusión defendible es:
 
 ---
 
-## 6. ¿Hay evidencia de una inversión de velocidad? — la sección crítica
+## 6. ¿Hay evidencia de una inversión de velocidad?: la sección crítica
 
 **Por qué esta sección es la más importante del documento.** **[NUESTRO]** El
 pipeline impone **monotonía creciente de Vs**, y el costo de ese supuesto está
@@ -460,7 +460,7 @@ Y la interpretación que el propio informe le da a esos valores bajos:
   entre sedimentos cuarzosos y arcillosos del área."*
 - **[INFORME, p. 32]**: *"en la secuencia basal del suelo, se observa una
   **importante reducción de la resistividad eléctrica, en los sectores del
-  SEV 01 y alrededores del mismo**"* — y SEV 01 y alrededores es, textualmente,
+  SEV 01 y alrededores del mismo**"*, y SEV 01 y alrededores es, textualmente,
   donde estamos nosotros.
 
 La capa 4 de SEV 01 (**24,2 Ω·m, de 4,15 a 24,0 m**) cae de lleno bajo ese umbral
@@ -481,7 +481,7 @@ arcillosa**, y arranca a 4,15 m.
 4. Se repite en un segundo sondeo independiente (SEV 03, a 8,36 m), con menor
    contraste pero el mismo signo.
 
-**En contra, y es un contrapeso de peso — hay que decirlo:**
+**En contra, y es un contrapeso de peso, hay que decirlo:**
 
 1. **Baja resistividad NO implica baja rigidez.** Una caída de ρ ÷ 4,3 puede
    responder a agua, salinidad, arcilla o combinaciones de las tres. La humedad
@@ -561,12 +561,12 @@ número.
 
 ### 7.3 Lo que ninguno de los dos da, y hace falta
 
-- **Densidad, humedad y plasticidad reales** — ni un SPT, ni un penetrómetro, ni
+- **Densidad, humedad y plasticidad reales**, ni un SPT, ni un penetrómetro, ni
   una calicata. Es el dato que arbitraría la discrepancia de §4.
-- **Vp medido** — resolvería el freático, daría ν(z) real en vez de 0,35 fijo, y
+- **Vp medido**, resolvería el freático, daría ν(z) real en vez de 0,35 fijo, y
   la relación Vp/Vs es, de hecho, **el discriminante clásico entre "más agua" y
   "más arcilla"**, que es la ambigüedad que dejamos abierta en §6.2.
-- **Columna litológica** — inexistente en el informe (§2.5).
+- **Columna litológica**, inexistente en el informe (§2.5).
 
 ---
 
@@ -574,7 +574,7 @@ número.
 
 Ordenadas por relación entre lo que aclaran y lo que cuestan.
 
-### Prioridad 1 — sin trabajo de campo
+### Prioridad 1: sin trabajo de campo
 
 1. **Pedir a la UCA el registro de la perforación recomendada.** [INFORME, p. 35]
    recomienda perforar hasta 60 m **en las coordenadas exactas de SEV 01**
@@ -596,7 +596,7 @@ Ordenadas por relación entre lo que aclaran y lo que cuestan.
    y máximo 132,1 m/s cerca de interfaces. No estima ν: documenta cuánto cambia
    el perfil antes de disponer de Vp medido.
 
-### Prioridad 2 — la próxima campaña, en el mismo predio
+### Prioridad 2: la próxima campaña, en el mismo predio
 
 4. **Una línea MASW centrada exactamente sobre la estaca de SEV 01**, con el mismo
    azimut que tuvo el tendido eléctrico. Es la verificación que convierte este
@@ -628,7 +628,7 @@ Ordenadas por relación entre lo que aclaran y lo que cuestan.
    capa de 1186 Ω·m de SEV 01 y de verificar si los 78 m/s son del suelo o del
    césped.
 
-### Prioridad 3 — barato y decisivo sobre puntos concretos
+### Prioridad 3: barato y decisivo sobre puntos concretos
 
 9. **Un penetrómetro dinámico ligero (DPL/DCP) o una calicata a 3 m** sobre la
    cancha. Arbitra §4 de forma directa: si el material a 1–2 m resulta suelto, el

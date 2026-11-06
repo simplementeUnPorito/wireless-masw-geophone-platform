@@ -1,4 +1,4 @@
-# slaveS3 — nodo GEO/HAMMER ESP32-S3
+# slaveS3: nodo GEO/HAMMER ESP32-S3
 
 Firmware único de esclavo. Se comunica con `masterS3` por ESP-NOW y con
 `AcondicionamientoAnalogico.cydsn` por I2C. El PSoC informa en boot

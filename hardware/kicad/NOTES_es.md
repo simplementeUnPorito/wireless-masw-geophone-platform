@@ -4,7 +4,7 @@ Este proyecto usa los módulos completos `CY8CKIT-059` y
 `ESP32-DevKitC V4 (38 pines)` como componentes enchufables de una placa
 portadora de una cara.
 
-> **Estado al 2 de septiembre de 2026 — no fabricar desde aquí.**
+> **Estado al 2 de septiembre de 2026, no fabricar desde aquí.**
 > `Tesis.kicad_sch`, `Tesis_complete.kicad_sch` y `Tesis.kicad_pcb` son el
 > primer traspaso manual del TopDesign, de la revisión anterior. **No están
 > cableados**: los símbolos están colocados y las etiquetas de red flotan
