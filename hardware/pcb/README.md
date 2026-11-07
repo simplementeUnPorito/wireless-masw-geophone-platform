@@ -1,13 +1,13 @@
-# PCB exports / Exportaciones de PCB
+# PCB renders / Renders de PCB
 
-Drop the board exports here with these exact names. The main README will pick them up.
-Colocá aquí las exportaciones de la placa con estos nombres exactos. El README principal las va a mostrar.
+Exported from the EasyEDA Pro project [`../easyeda/geophone-iot.epro2`](../easyeda/geophone-iot.epro2) (open with EasyEDA Pro 2.x or later).
+Exportados del proyecto de EasyEDA Pro [`../easyeda/geophone-iot.epro2`](../easyeda/geophone-iot.epro2).
 
 | File | Content |
 |---|---|
-| `pcb-3d.png` | 3D render (replaces `pcb-3d.svg` placeholder) |
-| `pcb-top.png` | Top layer |
-| `pcb-bottom.png` | Bottom layer |
-| `schematic.pdf` | Schematic |
-| `gerber.zip` | Fabrication files |
-| `bom.csv` | Bill of materials |
+| `renders/panel-all-boards.png` | The four boards of one node |
+| `renders/psoc-acquisition-board.png` | PSoC 5LP acquisition and analog front-end |
+| `renders/esp32s3-node-board.png` | ESP32-S3 radio node |
+| `renders/power-board.png` | Isolated power stage |
+| `renders/ui-board.png` | OLED and buttons |
+| `renders/schematic-*.png` | Schematic pages (PSoC/analog, ESP32-S3, power) |

@@ -58,9 +58,15 @@ flowchart LR
 | Research | Wi-Fi Fine Timing Measurement (FTM) for node time sync and array geometry |
 
 ### PCB
-<p align="center"><img src="hardware/pcb/pcb-3d.svg" width="560" alt="PCB render placeholder"><br><sub>Acquisition board 3D render (coming soon).</sub></p>
+The node is split into four boards designed in EasyEDA Pro, so the analog front-end, the radio and the power stage can be revised independently. Source project: [`hardware/easyeda/geophone-iot.epro2`](hardware/easyeda/geophone-iot.epro2).
 
-See [`hardware/pcb/`](hardware/pcb/) for the exports that will be published.
+<p align="center"><img src="hardware/pcb/renders/panel-all-boards.png" width="520" alt="Panel with the four node boards"><br><sub>The four boards of one acquisition node.</sub></p>
+
+<table><tr>
+<td align="center" width="25%"><a href="hardware/pcb/renders/psoc-acquisition-board.png"><img src="hardware/pcb/renders/psoc-acquisition-board.png" width="260" alt="PSoC 5LP acquisition and analog front-end"></a><br><sub>PSoC 5LP acquisition and analog front-end</sub></td><td align="center" width="25%"><a href="hardware/pcb/renders/esp32s3-node-board.png"><img src="hardware/pcb/renders/esp32s3-node-board.png" width="260" alt="ESP32-S3 radio node"></a><br><sub>ESP32-S3 radio node</sub></td><td align="center" width="25%"><a href="hardware/pcb/renders/power-board.png"><img src="hardware/pcb/renders/power-board.png" width="260" alt="Isolated power (TRACO DC-DC)"></a><br><sub>Isolated power (TRACO DC-DC)</sub></td><td align="center" width="25%"><a href="hardware/pcb/renders/ui-board.png"><img src="hardware/pcb/renders/ui-board.png" width="260" alt="Operator interface: OLED and buttons"></a><br><sub>Operator interface: OLED and buttons</sub></td>
+</tr></table>
+
+Schematics: [PSoC / analog chain](hardware/pcb/renders/schematic-psoc-analog.png) · [ESP32-S3](hardware/pcb/renders/schematic-esp32s3.png) · [power](hardware/pcb/renders/schematic-power.png)
 
 ### Publications
 1. **E. D. Álvarez, V. A. González, E. A. Vargas Cabral**, "Digitally Assisted Analog Front-End for Geophone Instrumentation," *IEEE URUCON 2026*, Montevideo, Uruguay, Nov. 16–18, 2026. Accepted; link will be added once published.
