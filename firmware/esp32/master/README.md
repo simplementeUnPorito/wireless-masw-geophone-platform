@@ -42,3 +42,9 @@ node --check data/js/app.js
 
 Los scripts que abren COM o WebSocket necesitan el banco y no son pruebas
 offline.
+
+## Build status / Estado de compilacion
+
+Build status (verified 2026-11-06 with PlatformIO, env `masterS3`, board esp32-s3-devkitc-1, pioarduino platform 55.03.312 / Arduino 3.3.12 / ESP-IDF 5.5.5): compiles (default environment build, in a temporary copy).
+
+Estado de compilacion (verificado 2026-11-06 con PlatformIO, entorno `masterS3`, placa esp32-s3-devkitc-1, plataforma pioarduino 55.03.312 / Arduino 3.3.12 / ESP-IDF 5.5.5): compila (compilacion del entorno por defecto, en una copia temporal).

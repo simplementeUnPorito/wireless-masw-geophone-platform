@@ -40,3 +40,9 @@ python psoc_reset_recovery_test.py --self-test
 ```
 
 Las ejecuciones sin `--self-test` abren un puerto serie y requieren hardware.
+
+## Build status / Estado de compilacion
+
+Build status (verified 2026-11-06 with PlatformIO, env `slaveS3`, board esp32-s3-devkitc-1, pioarduino platform 55.03.312 / Arduino 3.3.12 / ESP-IDF 5.5.5): compiles (default environment build, in a temporary copy).
+
+Estado de compilacion (verificado 2026-11-06 con PlatformIO, entorno `slaveS3`, placa esp32-s3-devkitc-1, plataforma pioarduino 55.03.312 / Arduino 3.3.12 / ESP-IDF 5.5.5): compila (compilacion del entorno por defecto, en una copia temporal).
