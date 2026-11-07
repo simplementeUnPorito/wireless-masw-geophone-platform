@@ -68,6 +68,13 @@ The node is split into four boards designed in EasyEDA Pro, so the analog front-
 
 Schematics: [PSoC / analog chain](hardware/pcb/renders/schematic-psoc-analog.png) · [ESP32-S3](hardware/pcb/renders/schematic-esp32s3.png) · [power](hardware/pcb/renders/schematic-power.png)
 
+### Field and bench photos
+<table><tr>
+<td align="center" width="33%"><img src="docs/img/photos/01-night-field-survey.jpg" width="280" alt="Night field survey with acquisition equipment"><br><sub>Night field survey with acquisition equipment</sub></td><td align="center" width="33%"><img src="docs/img/photos/02-geophone-sensor.jpg" width="280" alt="Geophone sensor with BNC cable"><br><sub>Geophone sensor with BNC cable</sub></td><td align="center" width="33%"><img src="docs/img/photos/03-geophone-wire-solder.jpg" width="280" alt="Geophone case with soldered signal wires"><br><sub>Geophone case with soldered signal wires</sub></td>
+</tr><tr>
+<td align="center" width="50%"><img src="docs/img/photos/04-scope-impulse.jpg" width="360" alt="Oscilloscope showing damped impulse response"><br><sub>Oscilloscope showing damped impulse response</sub></td><td align="center" width="50%"><img src="docs/img/photos/08-lab-bench.jpg" width="360" alt="Lab bench with acquisition boards and test equipment"><br><sub>Lab bench with acquisition boards and test equipment</sub></td>
+</tr></table>
+
 ### Publications
 1. **E. D. Álvarez, V. A. González, E. A. Vargas Cabral**, "Digitally Assisted Analog Front-End for Geophone Instrumentation," *IEEE URUCON 2026*, Montevideo, Uruguay, Nov. 16–18, 2026. Accepted; link will be added once published.
 2. **E. D. Álvarez, E. A. Vargas Cabral, V. A. González**, "Desarrollo y evaluación experimental de una plataforma electrónica distribuida para adquisición sísmica orientada al análisis MASW," *XI Encuentro de Investigadores del Paraguay*, Asunción, 2026. Peer-reviewed abstract, oral presentation #226.
@@ -108,6 +115,13 @@ Es mi tesis de Ingeniería Electrónica en la Universidad Católica "Nuestra Se�
 
 ### Estructura
 Firmware PSoC y ESP32-S3, software Python, modelos Python/MATLAB y diseño de PCB en KiCad/JitX. Cada carpeta tiene su README con instrucciones de compilación y ejecución.
+
+### Fotos de campo y laboratorio
+<table><tr>
+<td align="center" width="33%"><img src="docs/img/photos/01-night-field-survey.jpg" width="280" alt="Night field survey with acquisition equipment"><br><sub>Night field survey with acquisition equipment</sub></td><td align="center" width="33%"><img src="docs/img/photos/02-geophone-sensor.jpg" width="280" alt="Geophone sensor with BNC cable"><br><sub>Geophone sensor with BNC cable</sub></td><td align="center" width="33%"><img src="docs/img/photos/03-geophone-wire-solder.jpg" width="280" alt="Geophone case with soldered signal wires"><br><sub>Geophone case with soldered signal wires</sub></td>
+</tr><tr>
+<td align="center" width="50%"><img src="docs/img/photos/04-scope-impulse.jpg" width="360" alt="Oscilloscope showing damped impulse response"><br><sub>Oscilloscope showing damped impulse response</sub></td><td align="center" width="50%"><img src="docs/img/photos/08-lab-bench.jpg" width="360" alt="Lab bench with acquisition boards and test equipment"><br><sub>Lab bench with acquisition boards and test equipment</sub></td>
+</tr></table>
 
 ### Autor
 **Elías David Álvarez Martínez**, Investigador Júnior, FCT – Universidad Católica "Nuestra Señora de la Asunción", Paraguay · elias.alvarez@uc.edu.py
