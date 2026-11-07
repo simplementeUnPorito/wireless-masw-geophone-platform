@@ -108,7 +108,7 @@ El Análisis Multicanal de Ondas Superficiales (MASW) estima el perfil de veloci
 
 Cada nodo usa un **Frente Analógico Asistido Digitalmente (DA-AFE)** sobre PSoC 5LP. El multiplexor analógico, el ADC delta-sigma, el bloque de filtro digital y los VDAC forman un sistema de realimentación que recentra cada etapa analógica antes de la adquisición. Durante la adquisición, la ruta de señal permanece sin cambios.
 
-Este trabajo corresponde a mi tesis de Ingeniería Electrónica en la Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Directores: Eng. Enrique A. Vargas Cabral, PhD, y Eng. Vicente A. González, PhD.
+Este trabajo corresponde a mi tesis de Ingeniería Electrónica en la Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Directores: Ing. Enrique A. Vargas Cabral, PhD, e Ing. Vicente A. González, PhD.
 
 <p align="center"><img src="docs/img/field-records-waterfall.png" width="760" alt="Registros sísmicos de campo adquiridos con la plataforma: golpe de martillo registrado a distancias de 10 m a 50 m"><br><sub>Registros sísmicos de campo adquiridos con la plataforma: golpe de martillo registrado a distancias de 10 m a 50 m</sub></p>
 
