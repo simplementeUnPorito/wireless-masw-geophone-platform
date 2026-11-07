@@ -1,7 +1,6 @@
 <p align="center"><img src="docs/img/banner.svg" width="100%" alt="Wireless MASW Geophone Platform"></p>
 
-<p align="center"><br>
-<img src="https://img.shields.io/badge/PSoC-5LP-1f6feb"> <img src="https://img.shields.io/badge/ESP32--S3-ESP--NOW-e7352c"> <img src="https://img.shields.io/badge/Python-PyQt6%20%7C%20FastAPI-3776ab"> <img src="https://img.shields.io/badge/MATLAB-Simulink-orange"> <img src="https://img.shields.io/badge/PCB-KiCad%20%7C%20JitX-314cb6"> <img src="https://img.shields.io/badge/IEEE-URUCON%202026-00629b"></p>
+<p align="center"><img src="https://img.shields.io/badge/Year-2025--2026-555"> <img src="https://img.shields.io/badge/PSoC-5LP-1f6feb"> <img src="https://img.shields.io/badge/ESP32--S3-ESP--NOW-e7352c"> <img src="https://img.shields.io/badge/Python-PyQt6%20%7C%20FastAPI-3776ab"> <img src="https://img.shields.io/badge/MATLAB-Simulink-orange"> <img src="https://img.shields.io/badge/PCB-KiCad%20%7C%20JitX-314cb6"> <img src="https://img.shields.io/badge/IEEE-URUCON%202026-00629b"></p>
 
 <p align="center"><a href="#english">English</a> · <a href="#español">Español</a></p>
 
