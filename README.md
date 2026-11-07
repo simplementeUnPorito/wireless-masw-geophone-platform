@@ -14,7 +14,7 @@ Multichannel Analysis of Surface Waves (MASW) infers ground shear-wave velocity 
 
 Each node uses a **Digitally Assisted Analog Front-End (DA-AFE)** on a PSoC 5LP. Its analog multiplexer, delta-sigma ADC, digital filter block and voltage DACs form a feedback system that recenters every analog stage before acquisition. The signal path remains unchanged during acquisition.
 
-This work is my Electronics Engineering thesis at Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Advisor: Enrique A. Vargas Cabral, PhD.
+This work is my Electronics Engineering thesis at Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Advisors: Eng. Enrique A. Vargas Cabral, PhD, and Eng. Vicente A. González, PhD.
 
 
 <p align="center"><img src="docs/img/field-records-waterfall.png" width="760" alt="Seismic field records acquired with the platform: hammer shot recorded at offsets from 10 m to 50 m"><br><sub>Seismic field records acquired with the platform: hammer shot recorded at offsets from 10 m to 50 m</sub></p>
@@ -69,11 +69,8 @@ The node is split into four boards designed in EasyEDA Pro, so the analog front-
 Schematics: [PSoC / analog chain](hardware/pcb/renders/schematic-psoc-analog.png) · [ESP32-S3](hardware/pcb/renders/schematic-esp32s3.png) · [power](hardware/pcb/renders/schematic-power.png)
 
 ### Field and bench photos
-<table><tr>
-<td align="center" width="33%"><img src="docs/img/photos/01-night-field-survey.jpg" width="280" alt="Night field survey with acquisition equipment"><br><sub>Night field survey with acquisition equipment</sub></td><td align="center" width="33%"><img src="docs/img/photos/02-geophone-sensor.jpg" width="280" alt="Geophone sensor with BNC cable"><br><sub>Geophone sensor with BNC cable</sub></td><td align="center" width="33%"><img src="docs/img/photos/03-geophone-wire-solder.jpg" width="280" alt="Geophone case with soldered signal wires"><br><sub>Geophone case with soldered signal wires</sub></td>
-</tr><tr>
-<td align="center" width="50%"><img src="docs/img/photos/04-scope-impulse.jpg" width="360" alt="Oscilloscope showing damped impulse response"><br><sub>Oscilloscope showing damped impulse response</sub></td><td align="center" width="50%"><img src="docs/img/photos/08-lab-bench.jpg" width="360" alt="Lab bench with acquisition boards and test equipment"><br><sub>Lab bench with acquisition boards and test equipment</sub></td>
-</tr></table>
+<!-- Photos to be selected by the author. -->
+_Coming soon._
 
 ### Publications
 1. **E. D. Álvarez, V. A. González, E. A. Vargas Cabral**, "Digitally Assisted Analog Front-End for Geophone Instrumentation," *IEEE URUCON 2026*, Montevideo, Uruguay, Nov. 16–18, 2026. Accepted; link will be added once published.
@@ -107,7 +104,7 @@ El Análisis Multicanal de Ondas Superficiales (MASW) estima el perfil de veloci
 
 Cada nodo usa un **Frente Analógico Asistido Digitalmente (DA-AFE)** sobre PSoC 5LP. El multiplexor analógico, el ADC delta-sigma, el bloque de filtro digital y los VDAC forman un sistema de realimentación que recentra cada etapa analógica antes de la adquisición. Durante la adquisición, la ruta de señal permanece sin cambios.
 
-Es mi tesis de Ingeniería Electrónica en la Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Tutor: Enrique A. Vargas Cabral, PhD.
+Es mi tesis de Ingeniería Electrónica en la Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Tutores: Ing. Enrique A. Vargas Cabral, PhD, e Ing. Vicente A. González, PhD.
 
 ### Logros
 - **Artículo aceptado con revisión por pares en IEEE URUCON 2026** (Montevideo, nov. 2026).
@@ -120,11 +117,8 @@ Es mi tesis de Ingeniería Electrónica en la Universidad Católica "Nuestra Se�
 Firmware PSoC y ESP32-S3, software Python, modelos Python/MATLAB y diseño de PCB en KiCad/JitX. Cada carpeta tiene su README con instrucciones de compilación y ejecución.
 
 ### Fotos de campo y laboratorio
-<table><tr>
-<td align="center" width="33%"><img src="docs/img/photos/01-night-field-survey.jpg" width="280" alt="Night field survey with acquisition equipment"><br><sub>Night field survey with acquisition equipment</sub></td><td align="center" width="33%"><img src="docs/img/photos/02-geophone-sensor.jpg" width="280" alt="Geophone sensor with BNC cable"><br><sub>Geophone sensor with BNC cable</sub></td><td align="center" width="33%"><img src="docs/img/photos/03-geophone-wire-solder.jpg" width="280" alt="Geophone case with soldered signal wires"><br><sub>Geophone case with soldered signal wires</sub></td>
-</tr><tr>
-<td align="center" width="50%"><img src="docs/img/photos/04-scope-impulse.jpg" width="360" alt="Oscilloscope showing damped impulse response"><br><sub>Oscilloscope showing damped impulse response</sub></td><td align="center" width="50%"><img src="docs/img/photos/08-lab-bench.jpg" width="360" alt="Lab bench with acquisition boards and test equipment"><br><sub>Lab bench with acquisition boards and test equipment</sub></td>
-</tr></table>
+<!-- Fotos a elegir por el autor. -->
+_Próximamente._
 
 ### Autor
 **Elías David Álvarez Martínez**, Investigador Júnior, FCT – Universidad Católica "Nuestra Señora de la Asunción", Paraguay · elias.alvarez@uc.edu.py
