@@ -11,3 +11,4 @@ Exportados del proyecto de EasyEDA Pro [`../easyeda/geophone-iot.epro2`](../easy
 | `renders/power-board.png` | Isolated power stage |
 | `renders/ui-board.png` | OLED and buttons |
 | `renders/schematic-*.png` | Schematic pages (PSoC/analog, ESP32-S3, power) |
+| `renders/fabricated-panel-top.png` | Fabricated four-layer panel, top side rendered from the Gerbers in `../gerber/` |
