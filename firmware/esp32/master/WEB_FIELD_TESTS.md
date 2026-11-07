@@ -1,7 +1,7 @@
 # UI Web: Checklist de pruebas de campo
 
 Validación de la interfaz web del maestro ESP32. Requiere hardware real:
-maestro en COM8, AP `GeoNetwork`, celular o PC conectado a `192.168.4.1`.
+maestro en COM8, AP `GeoNetwork`, celular o PC conectado a `<AP_GATEWAY>`.
 
 Estado vigente del banco y veredictos: `docs/plan_pruebas_precampo.md` (matriz
 fina) y `docs/HANDOFF_SESION_2026-07-12.md` (operativa y estado al cierre).
@@ -53,7 +53,7 @@ repetirla pasando flags de la CLI antigua a este script.
 
 El master admite UN cliente WS. Una conexion nueva desde la MISMA IP roba el
 socket (takeover, close 1001) y la UI del navegador reconecta sola para
-siempre: si quedo una pestania abierta con `http://192.168.4.1/` en la misma
+siempre: si quedo una pestania abierta con `http://<AP_GATEWAY>/` en la misma
 PC desde la que corre el script, ambos se roban el socket cada 1-2 s y el
 dump de VER se aborta a mitad (`DUMPING -> ARMED`, `DATA=0` en el probe).
 Sintoma tipico: `ws_capture_test.py` termina con `total connects=5` o mas y
@@ -62,7 +62,7 @@ Sintoma tipico: `ws_capture_test.py` termina con `total connects=5` o mas y
 Mitigaciones (2026-07-02):
 
 1. Lo ideal: cerrar toda pestania con la UI antes de correr scripts de WS.
-   `netstat -ano | findstr 192.168.4.1` delata al proceso dueno del socket.
+   `netstat -ano | findstr <AP_GATEWAY>` delata al proceso dueno del socket.
 2. `GET /ws-reset` cierra todos los clientes WS del master (la UI reconecta
    ~1 s despues, asi que solo abre una ventana corta).
 3. Si no se puede cerrar la pestania, usar la estrategia del probe
@@ -75,7 +75,7 @@ Mitigaciones (2026-07-02):
 ## Smoke test
 
 1. Celular conectado a `GeoNetwork` (password set by `MASTER_AP_PASS_OVERRIDE` or `<AP_PASSWORD>` in `main.cpp`).
-2. Abrir `http://192.168.4.1/`.
+2. Abrir `http://<AP_GATEWAY>/`.
 3. Confirmar que la página carga y el estado WS dice "conectado".
 4. Verificar heartbeat: estado `IDLE` o `ARMED` aparece en logs.
 
@@ -116,7 +116,7 @@ Mitigaciones (2026-07-02):
 
 ## Validacion 2026-07-02
 
-- `/health`: `200 OK`, `littlefs=ok`, `ap_ip=192.168.4.1`.
+- `/health`: `200 OK`, `littlefs=ok`, `ap_ip=<AP_GATEWAY>`.
 - `ws_cmd_test.py --node 2 --total 35`: ACK para ARM, PGA, VDAC, PGAVDAC,
   LATENCY y STOP; HELLO/STATUS del nodo 2.
 - El probe heredado de captura FIR del nodo 2 obtuvo ACK de stream, VER
@@ -157,7 +157,7 @@ Para validar la UI sin el PSoC Hammer físico:
 
 ```bash
 python "firmware/esp32/Nodo comunicación/simulate_hammer_dummy.py" \
-  --host 192.168.4.1 --node 1 --type hammer --fs 2604 --psoc 1
+  --host <AP_GATEWAY> --node 1 --type hammer --fs 2604 --psoc 1
 ```
 
 La UI debe mostrar `Hammer (S1)` sin el campo "Offset m".

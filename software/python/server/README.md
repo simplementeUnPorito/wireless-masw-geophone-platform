@@ -29,8 +29,8 @@ Las tres raíces se pueden fijar de forma independiente con `--raw-root`,
 servidor). Sus equivalentes son `TESIS_RAW_ROOT`, `TESIS_PROCESSED_ROOT` y
 `TESIS_SERVER_DATA_ROOT`.
 
-`TESIS_DATA_ROOT=D:\campaña` mueve por sí sola el árbol completo a
-`D:\campaña\raw`, `D:\campaña\processed` y `D:\campaña\server`. Las variables
+`TESIS_DATA_ROOT=<DATA_ROOT>` mueve por sí sola el árbol completo a
+`<DATA_ROOT>/raw`, `<DATA_ROOT>/processed` y `<DATA_ROOT>/server`. Las variables
 específicas anteriores tienen precedencia si esas raíces se montan en discos
 distintos.
 

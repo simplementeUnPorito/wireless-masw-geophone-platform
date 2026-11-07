@@ -95,6 +95,9 @@ Each folder has its own README with build and run instructions and the interface
 ### Author
 **Elías David Álvarez Martínez**, Junior Researcher, Facultad de Ciencias y Tecnología, Universidad Católica "Nuestra Señora de la Asunción", Paraguay · elias.alvarez@uc.edu.py
 
+### License
+The code in this repository is released under the MIT License; see [LICENSE](LICENSE).
+
 ---
 
 ## Español
@@ -125,6 +128,9 @@ Firmware PSoC y ESP32-S3, software Python, modelos Python/MATLAB y diseño de PC
 
 ### Autor
 **Elías David Álvarez Martínez**, Investigador Júnior, FCT – Universidad Católica "Nuestra Señora de la Asunción", Paraguay · elias.alvarez@uc.edu.py
+
+### Licencia
+El código de este repositorio se distribuye bajo la licencia MIT; consulte [LICENSE](LICENSE).
 
 ---
 <sub>Code released under the MIT License. © 2026 Elías David Álvarez Martínez.</sub>
