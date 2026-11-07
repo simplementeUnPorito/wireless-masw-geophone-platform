@@ -10,9 +10,9 @@
 ## English
 
 ### Overview
-Multichannel Analysis of Surface Waves (MASW) infers shear-wave velocity profiles of the ground from the dispersion of Rayleigh waves recorded by an array of geophones. Commercial seismographs that do this are expensive and cabled. This research project designs and builds a **distributed, wireless alternative**: each geophone has its own acquisition node, nodes synchronize and report over ESP-NOW to a master unit, and the field data are reviewed and processed in Python.
+Multichannel Analysis of Surface Waves (MASW) infers ground shear-wave velocity profiles from the dispersion of Rayleigh waves recorded by an array of geophones. Commercial seismographs for this work are expensive and require cables. This research project develops a **distributed, wireless alternative**: each geophone has its own acquisition node, the nodes synchronize and send data to a master unit over ESP-NOW, and Python tools handle field review and processing.
 
-The core of each node is a **Digitally Assisted Analog Front-End (DA-AFE)** on a PSoC 5LP. The PSoC reuses its own analog multiplexer, delta-sigma ADC, digital filter block and voltage DACs as a feedback system that recenters every analog stage before acquisition. After that, it leaves the signal path untouched.
+Each node uses a **Digitally Assisted Analog Front-End (DA-AFE)** on a PSoC 5LP. Its analog multiplexer, delta-sigma ADC, digital filter block and voltage DACs form a feedback system that recenters every analog stage before acquisition. The signal path remains unchanged during acquisition.
 
 This work is my Electronics Engineering thesis at Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Advisor: Enrique A. Vargas Cabral, PhD.
 
@@ -82,7 +82,7 @@ Schematics: [PSoC / analog chain](hardware/pcb/renders/schematic-psoc-analog.png
 ### Repository layout
 ```
 firmware/psoc/        PSoC 5LP acquisition + digitally assisted AFE (PSoC Creator project, tests, pinout docs)
-firmware/esp32/       ESP32-S3 master (gateway, web UI, USB) and slave (acquisition node) — PlatformIO
+firmware/esp32/       ESP32-S3 master (gateway, web UI, USB) and slave (acquisition node): PlatformIO
 software/python/      Geophone Scope GUI (PyQt6), FastAPI field server, data sink, bench tools
 models/python/        compensator design, PI calibration model, MASW benchmarks and dispersion imaging
 models/matlab/        Simulink / analytical models of the analog chain, SM-24 geophone and controllers
@@ -103,9 +103,9 @@ The code in this repository is released under the MIT License; see [LICENSE](LIC
 ## Español
 
 ### Resumen
-El Análisis Multicanal de Ondas Superficiales (MASW) estima el perfil de velocidad de ondas de corte del suelo a partir de la dispersión de ondas Rayleigh registradas por un arreglo de geófonos. Los sismógrafos comerciales para esto son caros y cableados. Este proyecto de investigación diseña y construye una **alternativa distribuida e inalámbrica**: cada geófono tiene su propio nodo de adquisición, los nodos se sincronizan y reportan por ESP-NOW a una unidad maestra, y los datos de campo se revisan y procesan en Python.
+El Análisis Multicanal de Ondas Superficiales (MASW) estima el perfil de velocidad de ondas de corte del suelo a partir de la dispersión de ondas Rayleigh registradas por un arreglo de geófonos. Los sismógrafos comerciales para este trabajo son costosos y requieren cables. Este proyecto de investigación desarrolla una **alternativa distribuida e inalámbrica**: cada geófono tiene su propio nodo de adquisición, los nodos se sincronizan y envían datos por ESP-NOW a una unidad maestra, y las herramientas en Python permiten revisar y procesar los datos de campo.
 
-El núcleo de cada nodo es un **Frente Analógico Asistido Digitalmente (DA-AFE)** sobre PSoC 5LP. El PSoC reutiliza su multiplexor analógico, su ADC delta-sigma, su bloque de filtro digital y sus VDAC como un sistema de realimentación que recentra cada etapa analógica antes de adquirir. Después deja intacta la ruta de señal.
+Cada nodo usa un **Frente Analógico Asistido Digitalmente (DA-AFE)** sobre PSoC 5LP. El multiplexor analógico, el ADC delta-sigma, el bloque de filtro digital y los VDAC forman un sistema de realimentación que recentra cada etapa analógica antes de la adquisición. Durante la adquisición, la ruta de señal permanece sin cambios.
 
 Es mi tesis de Ingeniería Electrónica en la Universidad Católica "Nuestra Señora de la Asunción" (Paraguay). Tutor: Enrique A. Vargas Cabral, PhD.
 
