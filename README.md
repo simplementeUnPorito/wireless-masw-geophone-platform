@@ -19,11 +19,11 @@ This work is my Electronics Engineering thesis at Universidad Católica "Nuestra
 <p align="center"><img src="docs/img/field-records-waterfall.png" width="760" alt="Seismic field records acquired with the platform: hammer shot recorded at offsets from 10 m to 50 m"><br><sub>Seismic field records acquired with the platform: hammer shot recorded at offsets from 10 m to 50 m</sub></p>
 
 ### Highlights
-- **Peer-reviewed paper accepted at IEEE URUCON 2026** (Montevideo, Nov 2026): *Digitally Assisted Analog Front-End for Geophone Instrumentation.*
+- **IEEE URUCON 2026** (Montevideo, Nov 2026). Elías Álvarez presented the peer-reviewed paper *Digitally Assisted Analog Front-End for Geophone Instrumentation* as a poster. [Official program](https://urucon.uy/documents/ieee-urucon-2026-detailed-program.pdf#page=15).
 - **Residual DC offset at the ADC input cut from 2.9–45.8 % to 0.4–3.9 % of full scale.** Validated on two independently assembled boards and eight gain configurations, with one controller configuration for all of them. A one-sided sign test rejected "no reduction" in 10/10 paired restarts for every configuration (p ≤ 10⁻³, survives Bonferroni).
 - **Foreground calibration of a 4-stage chain (PGA → band-pass → summing → low-pass).** Each stage has its own VDAC, uses a PI law with deadband and anti-windup, and the PSoC's digital filter is reused as a 128-tap FIR DC estimator. Codes are stored per gain in EEPROM with CRC.
 - **Distributed wireless architecture.** ESP32-S3 slave nodes talk to a master/gateway over ESP-NOW. The gateway offers a web UI and USB. A dedicated SYNC line starts capture on every node.
-- **Field-tested** with hammer-source surveys (records above: offsets 10–50 m). Results presented orally at the XI Encuentro de Investigadores del Paraguay 2026.
+- **Field-tested** with hammer-source surveys (records above: offsets 10–50 m). Elías Álvarez presented the field results at the XI Encuentro de Investigadores del Paraguay 2026. [Oral presentation schedule, entry 226](https://www.encuentrodeinvestigadores.org.py/cronograma/Fisico_Matematicas_Ingenierias_Orales_2026.pdf#page=1).
 
 ### System architecture
 <p align="center"><img src="docs/img/system-architecture.png" width="720" alt="System architecture: SM-24 geophone, PSoC 5LP analog front end, ADC, digital filter, DMA, autocalibration controller, ESP32 slave and master"></p>
@@ -113,11 +113,11 @@ Este trabajo corresponde a mi tesis de Ingeniería Electrónica en la Universida
 <p align="center"><img src="docs/img/field-records-waterfall.png" width="760" alt="Registros sísmicos de campo adquiridos con la plataforma: golpe de martillo registrado a distancias de 10 m a 50 m"><br><sub>Registros sísmicos de campo adquiridos con la plataforma: golpe de martillo registrado a distancias de 10 m a 50 m</sub></p>
 
 ### Logros
-- **Artículo con revisión por pares aceptado en IEEE URUCON 2026** (Montevideo, nov. 2026): *Digitally Assisted Analog Front-End for Geophone Instrumentation.*
+- **IEEE URUCON 2026** (Montevideo, nov. 2026). Elías Álvarez presentó como póster el artículo arbitrado *Digitally Assisted Analog Front-End for Geophone Instrumentation*. [Programa oficial](https://urucon.uy/documents/ieee-urucon-2026-detailed-program.pdf#page=15).
 - **Offset DC residual en la entrada del ADC reducido de 2,9 a 45,8 % a 0,4 a 3,9 % de la escala completa.** Se validó en dos placas ensambladas de manera independiente y ocho configuraciones de ganancia, con una sola configuración del controlador para todas ellas. Una prueba de signos unilateral rechazó la hipótesis de "ninguna reducción" en 10/10 reinicios pareados para cada configuración (p ≤ 10⁻³, mantiene significancia con Bonferroni).
 - **Calibración en primer plano de una cadena de 4 etapas (PGA → pasabanda → sumador → pasabajos).** Cada etapa cuenta con su propio VDAC, emplea una ley PI con banda muerta y anti-windup, y reutiliza el filtro digital del PSoC como estimador de DC FIR de 128 coeficientes. Los códigos se almacenan por ganancia en EEPROM con CRC.
 - **Arquitectura inalámbrica distribuida.** Nodos esclavos ESP32-S3 se comunican por ESP-NOW con un maestro con UI web y USB. Una línea SYNC dedicada inicia la captura en todos los nodos.
-- **Probado en campo** mediante campañas con fuente de martillo (registros anteriores: distancias de 10 a 50 m). Los resultados se presentaron oralmente en el XI Encuentro de Investigadores del Paraguay 2026.
+- **Probado en campo** mediante campañas con fuente de martillo (registros anteriores: distancias de 10 a 50 m). Elías Álvarez presentó los resultados en el XI Encuentro de Investigadores del Paraguay 2026. [Cronograma de presentaciones orales, trabajo 226](https://www.encuentrodeinvestigadores.org.py/cronograma/Fisico_Matematicas_Ingenierias_Orales_2026.pdf#page=1).
 
 ### Arquitectura del sistema
 <p align="center"><img src="docs/img/system-architecture.png" width="720" alt="Arquitectura del sistema: geófono SM-24, frente analógico PSoC 5LP, ADC, filtro digital, DMA, controlador de autocalibración, ESP32 esclavo y maestro"></p>
